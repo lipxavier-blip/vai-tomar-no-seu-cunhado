@@ -1,0 +1,158 @@
+[
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 297.43,
+"c1": 297.94,
+"ctx": "falar, entendeu? Na verdade, ele está abrindo ⟦⟧ a captação dele para você falar e",
+"sobre": 0,
+"iso": "Ah, ah, ah, ah, ah.",
+"antes": "Na verdade, ele está abrindo a captação dele para você falar.",
+"depois": "Na verdade, ele está abrindo a captação dele para você falar.",
+"perdeu": [],
+"ganhou": []
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 398.75,
+"c1": 399.24,
+"ctx": "vamos bom eu sou o Felipe Xavier ⟦⟧ e vai tomar no seu cunhado Bruno,",
+"sobre": 0,
+"iso": "E?",
+"antes": "E... Vai... Tom...",
+"depois": "e vai tom",
+"perdeu": [],
+"ganhou": []
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 546.78,
+"c1": 547.28,
+"ctx": "casa já tem muitos anos e para ⟦ela⟧ ela precisa é eu conheço não né",
+"sobre": 0,
+"iso": "",
+"antes": "casa já tem muitos anos e para ela ela precisa",
+"depois": "casa já tem muitos anos. E para ela precisa...",
+"perdeu": [
+"ela"
+],
+"ganhou": []
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 1196.05,
+"c1": 1196.69,
+"ctx": "e tal, não segue o podcast sabe? ⟦⟧ E isso é importante porque quanto mais",
+"sobre": 0,
+"iso": "E...",
+"antes": "o podcast, sabe? E isso é importante, porque quanto mais a galera segue...",
+"depois": "o podcast, sabe? Isso é importante, porque quanto mais a galera segue...",
+"perdeu": [
+"e"
+],
+"ganhou": []
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 1203.79,
+"c1": 1204.27,
+"ctx": "comentar lá no próprio Spotify e tal, ⟦⟧ éee, eu acho que a gente aparece",
+"sobre": 0,
+"iso": "É...",
+"antes": "lá no próprio Spotify e tal. Eu acho que a gente aparece para mais pessoas.",
+"depois": "lá no próprio Spotify e tal. Eu acho que a gente aparece para mais pessoas.",
+"perdeu": [],
+"ganhou": []
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 1404.71,
+"c1": 1405.19,
+"ctx": "saiu tipo em junho, julho, sei lá. ⟦⟧ E foi isso aqui a vida real,",
+"sobre": 0,
+"iso": "Eeeeee...",
+"antes": "tipo em junho, julho, sei lá. E foi isso aqui a vida real, né?",
+"depois": "tipo em junho, julho, sei lá. E foi isso aqui a vida real, né?",
+"perdeu": [],
+"ganhou": []
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 1471.7,
+"c1": 1472.14,
+"ctx": "sertanejo, cantou sertanejo, que ela tá torando. ⟦⟧ Ai, é muito bom. Vamos lá. Esse",
+"sobre": 0,
+"iso": "",
+"antes": "Ah, é muito bom.",
+"depois": "Ah, é muito bom.",
+"perdeu": [],
+"ganhou": []
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 1499.38,
+"c1": 1500.22,
+"ctx": "da gente. Pois é, pois é, mas ⟦tudo bem,⟧ tudo bem. A gente só precisa arrumar",
+"sobre": 0,
+"iso": "Tudo bem.",
+"antes": "Pois é, pois é. Mas tudo bem, tudo bem. A gente só precisa arrumar um jeito de gravar.",
+"depois": "Pois é, pois é. Mas, tudo bem. A gente só precisa arrumar um jeito de gravar.",
+"perdeu": [
+"tudo",
+"bem"
+],
+"ganhou": []
+},
+{
+"faixa": "fel",
+"tipo": "é isso",
+"c0": 2064.52,
+"c1": 2065.09,
+"ctx": "obrigação. Se você é fã de verdade ⟦é isso⟧ aí. Melhor, só melhora hein Bruno, eu",
+"sobre": 0,
+"iso": "É isso aí.",
+"antes": "Obrigação. Se você é fã de verdade, é isso aí.",
+"depois": "Obrigação. Se você é fã de verdade aí.",
+"perdeu": [
+"e",
+"isso"
+],
+"ganhou": []
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 2100.57,
+"c1": 2101.78,
+"ctx": "aí. Vamos ver. Nossa! Essas 11 pessoas ⟦nos amam.⟧ Nos amam muito. Eu sinto isso, eu",
+"sobre": 0,
+"iso": "nos amam.",
+"antes": "Essas 11 pessoas nos amam. Nos amam muito. Eu sinto.",
+"depois": "Essas 11 pessoas nos amam muito. Eu sinto...",
+"perdeu": [
+"nos",
+"amam"
+],
+"ganhou": []
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 2505.66,
+"c1": 2506.32,
+"ctx": "sei o quê, mas o nosso podcast ⟦⟧ ele é isso. Muito bom, essa parte",
+"sobre": 0,
+"iso": "",
+"antes": "Mas o nosso podcast é isso.",
+"depois": "Mas o nosso podcast é isso.",
+"perdeu": [],
+"ganhou": []
+}
+]
