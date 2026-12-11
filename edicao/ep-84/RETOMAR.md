@@ -50,3 +50,4 @@ Ler `aprovacao/decisoes.json` → topo do `edit.py` (GAPS_FILE='gaps_m.npy', KEE
 - Falta só a capa da Paula na pasta 84 → descricao-ep-84.md, transcrição, commit, /publicar-episodio-vtnsc.
 - 11/12 14h08: descrição FINAL salva por ele (mudou a 1ª frase: "para os produtores de podcast", "Vai Tomar no seu cunhado"). Cópia em descricao-ep-84-aprovada-v2.json e descricao-ep-84.md. Paula já recebeu o texto pra capa.
 - 11/12 ~17h45: PUBLICADO como rascunho no Spreaker 76993146 e YouTube privado Djlmkkhxwns (thumbnail ok). Falta ele publicar/trocar visibilidade, post no Instagram pelo celular; depois conferir por API e concluir no Task X (nota → 85).
+- 11/12 ~18h10: NO AR. Spreaker publicado, YouTube público (conferidos por API), Instagram postado por ele. Task X: avulsa concluída, recorrentes com nota 85. Episódio fechado.
