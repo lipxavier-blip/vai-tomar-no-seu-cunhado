@@ -43,3 +43,9 @@ Ler `aprovacao/decisoes.json` → topo do `edit.py` (GAPS_FILE='gaps_m.npy', KEE
   "Saiu a retrospectiva do Spotify pra quem tem podcast, e a gente abriu a do Vai Tomar ao vivo. / Ouviu de fone? Conta pra gente se o microfone novo do Bruno fez diferença." + rodapé fixo.
   Subir: `nohup python3 edicao/servidor_aprovacao.py descricao-ep-84.html descricao-ep-84-aprovada.json 8817 &` (na raiz do repo). Se ele salvar a v2, o JSON novo não tem o título: o título vem da v1.
 - Falta: capas na pasta 84; depois `descricao-ep-84.md`, transcrição pra `transcricoes/84-a-gente-precisa-de-escassez/`, commit e `/publicar-episodio-vtnsc` (Task X: publicar hoje 17:50).
+
+## 11/12 ~14h10: corte 1 APROVADO sem alterações (pelo chat)
+- Áudio final = `Temporada 6/84/Episódio 84 - corte 1 (normalizado).mp3`, sem mexer.
+- Descrição: ele pediu título + descrição v2 pra mandar pra Paula fazer a capa (tratar a v2 como a que vai subir; confirmar se ele mudar algo).
+- Falta só a capa da Paula na pasta 84 → descricao-ep-84.md, transcrição, commit, /publicar-episodio-vtnsc.
+- 11/12 14h08: descrição FINAL salva por ele (mudou a 1ª frase: "para os produtores de podcast", "Vai Tomar no seu cunhado"). Cópia em descricao-ep-84-aprovada-v2.json e descricao-ep-84.md. Paula já recebeu o texto pra capa.
