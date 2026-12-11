@@ -34,3 +34,12 @@ Ler `aprovacao/decisoes.json` → topo do `edit.py` (GAPS_FILE='gaps_m.npy', KEE
 - Render: `EP=84 V=1 FAIXA=h nice -n 19 bash master.sh` → 43:27, -16,0 LUFS, -1,6 dBTP. Mapa em mapa.json (cópia mapa_c1.json).
 - Página do corte inteiro: aprovacao/corte1.html, porta 8816 → decisoes-c1.json (minuto do corte 1 → Riverside pelo mapping).
 - Prévias antigas (antes do ajuste) apagadas com ok dele.
+
+## 11/12 ~10h50: pausa pra reiniciar o Mac
+- Corte 1 inteiro: ele ainda não ouviu. Página `aprovacao/corte1.html`, porta 8816 → `decisoes-c1.json` (ainda não existe).
+  Subir: `cd edicao/ep-84/aprovacao && nohup python3 ../../servidor_aprovacao.py corte1.html decisoes-c1.json 8816 &`
+- Título APROVADO: "A gente precisa de escassez". Músicas: sobe assim mesmo. Tags aprovadas (ver `descricao-ep-84-aprovada-v1.json`).
+- Descrição: a v1 voltou com "Você sempre explica demais". A v2 curta está na página e espera o ok dele:
+  "Saiu a retrospectiva do Spotify pra quem tem podcast, e a gente abriu a do Vai Tomar ao vivo. / Ouviu de fone? Conta pra gente se o microfone novo do Bruno fez diferença." + rodapé fixo.
+  Subir: `nohup python3 edicao/servidor_aprovacao.py descricao-ep-84.html descricao-ep-84-aprovada.json 8817 &` (na raiz do repo). Se ele salvar a v2, o JSON novo não tem o título: o título vem da v1.
+- Falta: capas na pasta 84; depois `descricao-ep-84.md`, transcrição pra `transcricoes/84-a-gente-precisa-de-escassez/`, commit e `/publicar-episodio-vtnsc` (Task X: publicar hoje 17:50).
