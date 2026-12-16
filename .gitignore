@@ -9,3 +9,6 @@ edicao/**/*.mp3
 edicao/**/*.npy
 edicao/**/aprovacao/
 edicao/**/*.log
+edicao/**/*.raw
+edicao/**/lufs.txt
+edicao/**/final.txt

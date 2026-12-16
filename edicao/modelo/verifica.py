@@ -9,10 +9,10 @@ for c in C:
     if any(o['faixa'] == c['faixa'] and o['c0'] < c['c1'] and c['c0'] < o['c1'] for o in ok): continue
     ok.append(c)
 print(len(ok), 'candidatos depois do filtro', flush=True)
-m = WhisperModel('small', device='cpu', compute_type='int8', cpu_threads=6)
+m = WhisperModel('small', device='cpu', compute_type='int8', cpu_threads=3)
 X = {t: sf.SoundFile(f'{t}_d.wav') for t in ('fel', 'bru')}
 def rd(t, a, b):
-    f = X[t]; f.seek(int(a * SR)); return f.read(int((b - a) * SR), dtype='float32')
+    a = max(0.0, a); f = X[t]; f.seek(int(a * SR)); x = f.read(int((b - a) * SR), dtype='float32'); return x.mean(1) if x.ndim == 2 else x
 def tr(x):
     x = ss.resample_poly(x, 160, 441).astype('float32')
     s, _ = m.transcribe(x, language='pt', beam_size=5, condition_on_previous_text=False, vad_filter=False, without_timestamps=True)

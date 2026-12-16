@@ -1,0 +1,1386 @@
+[
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 1.58,
+"c1": 3.0,
+"ctx": " ⟦Quer que bate palma?⟧ Quer que bate palma pra você? Então",
+"sobre": 0.96
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 16.34,
+"c1": 17.01,
+"ctx": "Deixa eu te fazer uma pergunta Felipe. ⟦Quando,⟧ quando você passa os áudios pro rômulo,",
+"sobre": 0.41
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 19.87,
+"c1": 20.21,
+"ctx": "você passa os áudios pro rômulo, né, ⟦pra ele,⟧ pra ele editar o episódio, você passa",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 32.53,
+"c1": 33.26,
+"ctx": "inteligente, ele se vira, pode até duas, ⟦eu passo,⟧ eu passo os três áudios e aí",
+"sobre": 0.39
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 73.84,
+"c1": 74.43,
+"ctx": "episódio. Ou eu tenho impressão, eu escuto, ⟦pode falar,⟧ pode falar lá. Trabalhando. Entendi. Eu era",
+"sobre": 0.06
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 95.88,
+"c1": 96.64,
+"ctx": "que você é perdoado, mas tá bom. ⟦⟧ Não tá saindo episódio e parte da",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 147.88,
+"c1": 148.42,
+"ctx": "impedindo de publicar a podcast. Aham, sim. ⟦É,⟧ e vai sair episódio hoje no dia",
+"sobre": 0.05
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 201.15,
+"c1": 201.68,
+"ctx": "muito bom, aquele podcast é muito bom. ⟦Ai⟧ ai. Fazia muito tempo, cara. Fazia muito",
+"sobre": 0.28
+},
+{
+"faixa": "fel",
+"tipo": "é isso",
+"c0": 210.02,
+"c1": 211.05,
+"ctx": "desses bradios? Ótimo episódio, viu, gente? Recomendo. ⟦É, isso⟧ aí, drogas. Então você tá feliz. Entendi.",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "é isso",
+"c0": 244.32,
+"c1": 245.38,
+"ctx": "Então você tá feliz. Entendi. É, cara, ⟦é isso.⟧ Como foi sua semana no Bruno foi",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 245.81,
+"c1": 246.68,
+"ctx": "tá feliz. Entendi. É, cara, é isso. ⟦⟧ Como foi sua semana no Bruno foi",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 308.96,
+"c1": 309.69,
+"ctx": "e minha empresa não é uma mãe ⟦⟧ como é como era quando eu entrei",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 314.99,
+"c1": 315.38,
+"ctx": "mais é mas também não virou um ⟦⟧ pai é um pai ausente né tipo",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 342.68,
+"c1": 343.27,
+"ctx": "de entrega até o dia 18 que ⟦⟧ é sexta -feira que vem para a",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 439.54,
+"c1": 440.88,
+"ctx": "cassete já não consigo pensar mais entendeu ⟦é⟧ é mas é isso vamos vamos começar",
+"sobre": 0.55
+},
+{
+"faixa": "fel",
+"tipo": "é isso",
+"c0": 445.37,
+"c1": 446.57,
+"ctx": "consigo pensar mais entendeu é é mas ⟦é isso⟧ vamos vamos começar o episódio que eu",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 461.44,
+"c1": 461.91,
+"ctx": "eu tô sentindo vamos lá meu nome ⟦⟧ é E aí, Bruno, é porque você",
+"sobre": 0.47
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 461.98,
+"c1": 463.33,
+"ctx": "eu tô sentindo vamos lá meu nome ⟦⟧ é E aí, Bruno, é porque você",
+"sobre": 1.02
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 462.95,
+"c1": 464.36,
+"ctx": "Bruno Resente. Vai tomar no seu cunhado! ⟦⟧ Cara, como assim o episódio vai ser",
+"sobre": 0.18
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 463.33,
+"c1": 463.86,
+"ctx": "tô sentindo vamos lá meu nome é ⟦⟧ E aí, Bruno, é porque você teve",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 471.28,
+"c1": 471.68,
+"ctx": "aí, Bruno, é porque você teve uma ⟦⟧ viagem, entendeu? Nada de interessante aconteceu na",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 473.58,
+"c1": 474.44,
+"ctx": "uma viagem, entendeu? Nada de interessante aconteceu ⟦⟧ na minha vida na última semana, eu",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "é isso",
+"c0": 477.61,
+"c1": 477.94,
+"ctx": "um cavalo e cuidei do meu filho, ⟦é isso,⟧ entendeu? Então conta pra nós aí o",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "é isso",
+"c0": 529.32,
+"c1": 529.69,
+"ctx": "a primeira vez. Estranha a sensação, cara, ⟦é isso⟧ que eu tenho para dizer, sim, sim,",
+"sobre": 0.37
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 576.35,
+"c1": 577.74,
+"ctx": "Isso é uma coisa boa, né? É, ⟦eu achei que...⟧ Eu achei que ia ser um negócio,",
+"sobre": 0.8
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 591.61,
+"c1": 592.47,
+"ctx": "Foi, nossa, acho que eu vou dar ⟦uma...⟧ uma descansada, vai ser boa e tal.",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 600.33,
+"c1": 600.61,
+"ctx": "que eu não tinha me ligado tanto ⟦que⟧ que eu costumei é é de ser",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 601.55,
+"c1": 602.32,
+"ctx": "me ligado tanto que que eu costumei ⟦é⟧ é de ser um pai presente. É,",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 604.2,
+"c1": 604.62,
+"ctx": "é é de ser um pai presente. ⟦⟧ É, cara, eu, eu senti muito mais",
+"sobre": 0.42
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 605.04,
+"c1": 605.42,
+"ctx": "E o seu coração sentiu. Olha só, ⟦que,⟧ que coisa gostosa de escutar, não, que",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "é isso",
+"c0": 608.31,
+"c1": 609.01,
+"ctx": "que coisa gostosa de escutar, não, que ⟦é isso?⟧ É tipo assim, é porque a gente",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 609.3,
+"c1": 609.68,
+"ctx": "é é de ser um pai presente. ⟦⟧ É, cara, eu, eu senti muito mais",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 610.16,
+"c1": 610.33,
+"ctx": "de ser um pai presente. É, cara, ⟦eu,⟧ eu senti muito mais falta dele do",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "é isso",
+"c0": 702.76,
+"c1": 703.39,
+"ctx": "mas é a divisão de responsabilidade pô ⟦é isso⟧ é tipo assim por exemplo aqui em",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 717.58,
+"c1": 718.07,
+"ctx": "antes de começar a fedear a casa ⟦⟧ inteira, ela vai lembrar que tem que",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 730.35,
+"c1": 731.31,
+"ctx": "Então, então. Não, então, mas é porque ⟦você ia ficar,⟧ você ia ficar dois dias só, né?",
+"sobre": 0.48
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 753.87,
+"c1": 754.34,
+"ctx": "aguente, né? Ou tem, tem, não tem ⟦⟧ opção, né? Essa é a verdade. Às",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 783.81,
+"c1": 784.5,
+"ctx": "família, tem tudo isso também, acontece. Sacanagem. ⟦Ai⟧ ai. Eu espero que não tenha nenhum",
+"sobre": 0.69
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 877.14,
+"c1": 877.58,
+"ctx": "Mas assim, Flic, eu já tô marcado ⟦⟧ bem, né? Como diz a festa, eu",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 894.47,
+"c1": 894.93,
+"ctx": "opção de trabalhar lá, se quisesse também? ⟦⟧ Um dia vem as vacas magras e",
+"sobre": 0.45
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 943.69,
+"c1": 943.69,
+"ctx": "a gente sempre fica no mesmo hotel, ⟦e⟧ é na zona nobre de São Paulo,",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "é isso",
+"c0": 993.26,
+"c1": 994.78,
+"ctx": "São Paulo veio comemorar na confraternização brasileira ⟦e isso⟧ exatamente eu acho que o Brasil é",
+"sobre": 1.52
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 1048.06,
+"c1": 1048.53,
+"ctx": "completos fora de casa. Então o único ⟦⟧ dia que eu ia teoricamente gastar esse",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 1049.74,
+"c1": 1050.35,
+"ctx": "único dia que eu ia teoricamente gastar ⟦esse ticket,⟧ esse ticket de refeição, seria no sábado",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 1066.56,
+"c1": 1067.12,
+"ctx": "outros, eles chamaram de brunch, mais comida. ⟦⟧ E aí no almoço à tarde, eu",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 1120.79,
+"c1": 1121.38,
+"ctx": "baixo encontra, né? Aí sim, Bruno. Aham. ⟦⟧ Aí tipo, e você ia pagando todas",
+"sobre": 0.59
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 1148.4,
+"c1": 1148.93,
+"ctx": "isso. Aham. 190 pila num Uber, cara. ⟦⟧ Quero demais aí. Quero. Por favor. Eu",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 1167.32,
+"c1": 1168.02,
+"ctx": "Felipe? Pode deixar que eu tenha assunto. ⟦Tá bom,⟧ tá bom, beleza. quando você responde o",
+"sobre": 0.6
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 1169.53,
+"c1": 1169.99,
+"ctx": "tenha assunto. Tá bom, tá bom, beleza. ⟦⟧ quando você responde o formulário eles davam",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 1250.03,
+"c1": 1250.39,
+"ctx": "era uma preparação para sábado. O esquenta ⟦⟧ Bruno, né? O esquenta. Como que eles",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 1263.02,
+"c1": 1263.42,
+"ctx": "boa pergunta, o formulário estava em inglês, ⟦⟧ eles falaram Happy Hour no formulário, mas",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "é isso",
+"c0": 1286.76,
+"c1": 1303.96,
+"ctx": "sou desse eu gosto de reclamar quem ⟦é isso⟧ aí eu gosto de reclamar essa é",
+"sobre": 12.96
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 1299.92,
+"c1": 1300.01,
+"ctx": "não, Joana, não vou, não. Aí vai, ⟦aí,⟧ aí depois acha bom, ri e agradece,",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "é isso",
+"c0": 1302.91,
+"c1": 1303.47,
+"ctx": "aí depois acha bom, ri e agradece, ⟦é isso.⟧ Isso é gosto de linguagem. Aí sim,",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 1308.07,
+"c1": 1308.71,
+"ctx": "reclamar essa é a verdade e aí ⟦que⟧ que foi o esquenta tudo pago né",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 1313.51,
+"c1": 1314.08,
+"ctx": "falar era só chegar e se divertir ⟦que⟧ que tinha no esquenta churrasco Filipe, cara,",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 1354.97,
+"c1": 1356.14,
+"ctx": "bruno. Não, não quero, não quero, não ⟦quero saber.⟧ Quero saber só no dia que eu",
+"sobre": 0.4
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 1414.62,
+"c1": 1415.06,
+"ctx": "mais na sua com os BR. É, ⟦eles têm,⟧ eles têm em culturas bem em comum,",
+"sobre": 0.44
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 1455.04,
+"c1": 1455.52,
+"ctx": "eles eram tudo uma coisa só. Foi ⟦⟧ a Copa de 18, acho em 2018,",
+"sobre": 0.48
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 1503.8,
+"c1": 1504.41,
+"ctx": "próximo da guerra, tá bem mais afastado. ⟦⟧ Então, por exemplo, uma delas lá moram",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 1541.11,
+"c1": 1541.48,
+"ctx": "ucrânia né é a galera que tá ⟦do⟧ do lado da Rússia costuma falar que",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 1543.25,
+"c1": 1543.66,
+"ctx": "do lado da Rússia costuma falar que ⟦é⟧ e os ucranianos falam que e muito",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 1549.07,
+"c1": 1549.07,
+"ctx": "falo. É a capital da loucura. Enfim, ⟦e⟧ é isso. E aí, churrasca um cantano,",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "é isso",
+"c0": 1549.07,
+"c1": 1549.72,
+"ctx": "É a capital da loucura. Enfim, e ⟦é isso.⟧ E aí, churrasca um cantano, Reine, que",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 1553.27,
+"c1": 1554.72,
+"ctx": "um cantano, Reine, que é vontade, cara, ⟦fiquei feliz demais.⟧ Fiquei feliz demais. E aí, conheci toda",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 1557.32,
+"c1": 1559.11,
+"ctx": "ucranianos falam que e muito doido isso ⟦e⟧ e música bruno tinha música rolando tipo",
+"sobre": 1.62
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 1567.75,
+"c1": 1568.65,
+"ctx": "ambiente o que tinha DJ e o ⟦que⟧ que tava tocando meter um meter um",
+"sobre": 0.67
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 1576.33,
+"c1": 1577.78,
+"ctx": "DJ e o que que tava tocando ⟦meter um⟧ meter um funkzão lá para você descer",
+"sobre": 1.0
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 1600.56,
+"c1": 1601.52,
+"ctx": "estava tocando mais essas essas músicas aí. ⟦Tudo BR,⟧ tudo BR. Aí o famoso raça negra,",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 1609.0,
+"c1": 1609.46,
+"ctx": "foi na sexta -feira à noite né. ⟦⟧ E aí cara, chegou o fim da",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 1629.86,
+"c1": 1630.33,
+"ctx": "naquela, né? Não consigo, não tem energia. ⟦⟧ E eu falo pros meninos, eu falei",
+"sobre": 0.47
+},
+{
+"faixa": "bru",
+"tipo": "éee encurtado",
+"c0": 1630.75,
+"c1": 1631.42,
+"ctx": "né? Não consigo, não tem energia. E ⟦⟧ eu falo pros meninos, eu falei que",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 1717.82,
+"c1": 1717.87,
+"ctx": "empresa que eu tô há cinco anos ⟦eu⟧ Eu fui em 2022 eu acho, eu",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "é isso",
+"c0": 1771.85,
+"c1": 1772.47,
+"ctx": "vai eu tinha pedido nessas festas não ⟦é isso⟧ mas é porque qualquer tempinho que você",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 1791.61,
+"c1": 1792.09,
+"ctx": "mas cara não é todo dia véi ⟦⟧ e e e ainda sim não é",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 1801.5,
+"c1": 1802.14,
+"ctx": "vendo o primeiro tempo e olha lá ⟦tá⟧ tá ligado? Porque tá, é, não tem",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 1847.82,
+"c1": 1848.64,
+"ctx": "drenando. Ah, você dividiu o quarto? Olha ⟦aí.⟧ Aí, pelo menos isso, a empresa, a",
+"sobre": 0.82
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 1849.78,
+"c1": 1850.25,
+"ctx": "quarto? Olha aí. Aí, pelo menos isso, ⟦a empresa,⟧ a empresa economizando uma grana, hein. Nossa,",
+"sobre": 0.47
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 1855.42,
+"c1": 1855.87,
+"ctx": "né Felipe a diária do hotel lá ⟦num quarto⟧ num quarto formal em mil quatrocentos reais",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 1892.38,
+"c1": 1892.67,
+"ctx": "tá louco? Pois é. Enfim, aí chegou ⟦no⟧ no fatídico, né? Porque essa viagem foi",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 1911.61,
+"c1": 1912.1,
+"ctx": "dizendo pra você, Felipe, a gente chegou, ⟦⟧ eles alugaram, é como se fosse um",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 1925.73,
+"c1": 1926.1,
+"ctx": "pessoas no máximo, talvez nem isso, 80. ⟦⟧ Alugaram o mini -salão lá e a",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 1944.3,
+"c1": 1944.81,
+"ctx": "aí, tipo assim, da porta pra lá ⟦⟧ era onde era o salão, sabe? Só",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 1958.06,
+"c1": 1958.06,
+"ctx": "uma cortina, um véo, sei lá o ⟦que⟧ que era, e aí a gente ficou",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 1965.98,
+"c1": 1966.69,
+"ctx": "já é estranho, imagina casado. Que isso. ⟦⟧ Então já dava pra começar a encher",
+"sobre": 0.23
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 1968.2,
+"c1": 1968.72,
+"ctx": "Que isso. Então já dava pra começar ⟦⟧ a encher o tanque. Sim, sim. Mas",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 1970.34,
+"c1": 1970.81,
+"ctx": "de drinks. Então a galera já chegou ⟦⟧ e aí tipo assim, a festa não",
+"sobre": 0.22
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 2000.54,
+"c1": 2000.94,
+"ctx": "até ia falar. Puts, é outra cultura, ⟦⟧ né? Mas o brasileiro é engraçado. tá",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "é isso",
+"c0": 2009.95,
+"c1": 2010.38,
+"ctx": "brasileiro é engraçado. tá assim. Esporte fino. ⟦É isso,⟧ né? Que a galera chama? Tipo de",
+"sobre": 0.11
+},
+{
+"faixa": "bru",
+"tipo": "é isso",
+"c0": 2013.93,
+"c1": 2014.2,
+"ctx": "bem. Eu tava procurando a palavra, que ⟦é isso⟧ aí, esporte fino. O pessoal tava nesse",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 2020.03,
+"c1": 2020.42,
+"ctx": "nível assim. E aí, meu irmão, chegamos, ⟦⟧ né, tava no kiosk de drink, eu",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 2040.91,
+"c1": 2041.41,
+"ctx": "É isso, né? Que a galera chama? ⟦⟧ Tipo de banquetinha, né? Tipo isso. Aham.",
+"sobre": 0.5
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 2065.75,
+"c1": 2066.33,
+"ctx": "sabe. Aí fizeram uma arte lá e ⟦⟧ deixaram a imagem estática e ficou. E",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 2158.63,
+"c1": 2159.8,
+"ctx": "Felipe, era só tilápia, cebola roxa picada, ⟦é,⟧ é só isso. O cevite deles, talvez",
+"sobre": 0.33
+},
+{
+"faixa": "fel",
+"tipo": "é isso",
+"c0": 2158.75,
+"c1": 2158.8,
+"ctx": "amo ser vídeo, cara, puta. Pra mim ⟦é isso⟧ aí. Isso é bom de mais, bom",
+"sobre": 0.04
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 2166.69,
+"c1": 2167.82,
+"ctx": "ceviche, era só peixe com cebola, cara, ⟦caí matando,⟧ caí matando, ceviche de silápio moendo, aí",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 2203.03,
+"c1": 2203.03,
+"ctx": "Um parêntese, provei fico pela primeira vez ⟦e⟧ é uma bosta, fruta ruim, tem gosto.",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 2268.87,
+"c1": 2269.31,
+"ctx": "E também ninguém garante que é figo, ⟦⟧ é só suposição, é só suposição o",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 2269.31,
+"c1": 2270.35,
+"ctx": "E também ninguém garante que é figo, ⟦é só suposição,⟧ é só suposição o que provavelmente seria,",
+"sobre": 0.2
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 2287.63,
+"c1": 2288.0,
+"ctx": "que foi o Fruc. É, bem crente ⟦⟧ aqui, né? Enfim, várias coisas chique, cara.",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 2288.94,
+"c1": 2289.42,
+"ctx": "o Fruc. É, bem crente aqui, né? ⟦⟧ Enfim, várias coisas chique, cara. Sim, muito",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 2300.65,
+"c1": 2301.08,
+"ctx": "brilho, né? Queijo brilho também é chique. ⟦⟧ Eu não sei como é que chama",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 2358.94,
+"c1": 2359.45,
+"ctx": "fã de queijo, como qualquer queijo. Pois ⟦é.⟧ E eu lembro de ter comido um",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 2443.27,
+"c1": 2443.27,
+"ctx": "sou rico, né Bruno, não sei o ⟦que⟧ que é mil folhas, eu só sei",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 2445.02,
+"c1": 2445.02,
+"ctx": "é mil folhas, eu só sei o ⟦que⟧ que é mil folhas, tipo numa árvore",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 2483.31,
+"c1": 2483.95,
+"ctx": "Tipo formatura, sabe? Não, mas teve um ⟦⟧ cara em lá que o filme chamou",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 2489.02,
+"c1": 2489.7,
+"ctx": "hum, ele falava patrão, ah, é, brasileiro ⟦⟧ é Você fica passando vontade, Bruno? Quando",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 2545.14,
+"c1": 2545.14,
+"ctx": "porque o cheiro tá bom, tudo bom, ⟦e⟧ e a galera todo mundo comendo e",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 2573.17,
+"c1": 2573.58,
+"ctx": "aí sim, hein? Mas é mais longe, ⟦⟧ né? Não é na capital. Foi mal,",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 2576.63,
+"c1": 2577.13,
+"ctx": "também, é, exatamente, é mais pra lá. ⟦⟧ E aí, tipo assim, ia chegando o",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 2591.28,
+"c1": 2591.28,
+"ctx": "rol de copa e eu sei, véi, ⟦que⟧ que é isso? E ninguém na mesa",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "é isso",
+"c0": 2591.28,
+"c1": 2591.88,
+"ctx": "copa e eu sei, véi, que que ⟦é isso?⟧ E ninguém na mesa entendendo, rol de",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 2696.58,
+"c1": 2697.29,
+"ctx": "Fez marmitinha pra levar pra casa, não? ⟦Ai,⟧ ai, ai. Ah, é, Bruno? Eu imaginei",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 2697.29,
+"c1": 2697.9,
+"ctx": "marmitinha pra levar pra casa, não? Ai, ⟦ai,⟧ ai. Ah, é, Bruno? Eu imaginei que",
+"sobre": 0.39
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 2714.93,
+"c1": 2715.49,
+"ctx": "que fosse gostar de cara o quê? ⟦É.⟧ É, olha aí, foi mais contido né,",
+"sobre": 0.32
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 2735.19,
+"c1": 2735.63,
+"ctx": "a do churrasco no dia anterior, só ⟦⟧ tinha a música ambiente, aí já foi",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 2772.86,
+"c1": 2773.49,
+"ctx": "tinha... eu tô gritando? Ah, então tá, ⟦é porque⟧ é porque é porque a hora que",
+"sobre": 0.04
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 2773.49,
+"c1": 2773.81,
+"ctx": "eu tô gritando? Ah, então tá, é ⟦porque é⟧ porque é porque a hora que eu",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 2785.61,
+"c1": 2786.09,
+"ctx": "eu estou gritando. Ah, então tá bom. ⟦⟧ Dentro dessa festa ainda, Felipe, tinha a",
+"sobre": 0.2
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 2815.23,
+"c1": 2815.74,
+"ctx": "a tequila e no pratinho está o ⟦⟧ sal e o dispenser e não o",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 2834.59,
+"c1": 2834.9,
+"ctx": "né, o que é? Trabalheira, né. Não, ⟦pera aí,⟧ pera aí. Você não vai falar assim,",
+"sobre": 0.31
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 2834.91,
+"c1": 2835.35,
+"ctx": "cima, a barro, não sei o quê ⟦⟧ lá é adentro. mas eu não sei,",
+"sobre": 0.27
+},
+{
+"faixa": "bru",
+"tipo": "é isso",
+"c0": 2892.7,
+"c1": 2894.62,
+"ctx": "assim exatamente é verdade mas alguns felipes ⟦é isso⟧ vai ter gente vai falar que esse",
+"sobre": 0.2
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 2906.51,
+"c1": 2907.01,
+"ctx": "os manguaças então aí tá bom é ⟦eu quero⟧ eu quero ver onde que eles vão",
+"sobre": 0.31
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 2914.41,
+"c1": 2914.8,
+"ctx": "seria chamar de suco, né? Mas enfim. ⟦⟧ Com certeza tinha, mas enfim. O que",
+"sobre": 0.39
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 2928.41,
+"c1": 2929.36,
+"ctx": "multiplicou não tinha algo vai esse ferrar. ⟦⟧ Não, não. Assim, Bruno. Existe uma zoeira",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 2954.54,
+"c1": 2954.54,
+"ctx": "bebidas na casa dele tipo... Caraca, o ⟦que⟧ que que tem na casa do meu",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 2959.06,
+"c1": 2959.63,
+"ctx": "Isso? É, às vezes tipo tô lá ⟦⟧ e ele falou vamo Whisky comigo aí.",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 2961.22,
+"c1": 2961.77,
+"ctx": "lá e ele falou vamo Whisky comigo ⟦aí.⟧ Aí é um copinho dois e já",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 2962.93,
+"c1": 2963.33,
+"ctx": "comigo aí. Aí é um copinho dois ⟦⟧ e já era, entendeu? Até porque é",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 2968.08,
+"c1": 2968.56,
+"ctx": "forte pra um cassete, né véi? Não, ⟦⟧ claro que não. Bem de vez em",
+"sobre": 0.22
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 2991.45,
+"c1": 2992.11,
+"ctx": "em quando. É forte, é muito forte. ⟦⟧ Não, não dá não. Enquanto a gente",
+"sobre": 0.32
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 2994.79,
+"c1": 2995.28,
+"ctx": "Não, não dá não. Enquanto a gente ⟦⟧ com, sei lá, a gente começa a",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 3001.6,
+"c1": 3001.82,
+"ctx": "quatro long neck de cerveja, é dois ⟦do⟧ do escopinho de whisky já foi, aham,",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 3004.66,
+"c1": 3005.18,
+"ctx": "bebendo vinho assim. É o whisky assim. ⟦É,⟧ é foda, é foda. E aí os",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 3006.86,
+"c1": 3007.0,
+"ctx": "É, é foda, é foda. E aí ⟦os⟧ os drinks lá, mano, é igual que",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 3015.95,
+"c1": 3015.95,
+"ctx": "cachaça e eu gosto de caipirinha, o ⟦que⟧ que eu falo que é bem feita,",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "é isso",
+"c0": 3067.55,
+"c1": 3067.95,
+"ctx": "é eu não vou bebê entendeu mas ⟦é isso⟧ Felipe a festa foi essa e entrou",
+"sobre": 0.4
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 3083.04,
+"c1": 3084.03,
+"ctx": "já foi, aham, aham, ó, que isso, ⟦deixa eu,⟧ deixa eu fazer uma revelação Bruno, que",
+"sobre": 0.99
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 3093.74,
+"c1": 3094.14,
+"ctx": "de mais é fala por nem se ⟦você⟧ você for cantar? Não, não é, Felipe.",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 3098.73,
+"c1": 3099.06,
+"ctx": "cara, não, se for um cara o ⟦que,⟧ que tiver todo todo mundo que que",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 3100.23,
+"c1": 3100.53,
+"ctx": "o que, que tiver todo todo mundo ⟦que⟧ que tiver no rolê, é, for músico",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "é isso",
+"c0": 3111.33,
+"c1": 3111.89,
+"ctx": "para galera ele cantar desafinado e gritar, ⟦é isso.⟧ Naturalmente, tudo bem, Felipe, você pode achar",
+"sobre": 0.56
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 3142.63,
+"c1": 3143.06,
+"ctx": "nego cantando evidências que eu acho insuportável ⟦e⟧ é isso aí então né desculpa gente",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "é isso",
+"c0": 3143.06,
+"c1": 3143.4,
+"ctx": "cantando evidências que eu acho insuportável e ⟦é isso⟧ aí então né desculpa gente esse traço",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "éee encurtado",
+"c0": 3183.37,
+"c1": 3183.6,
+"ctx": "ter cerveja, você vai tomar refrigerante e ⟦⟧ tal, e aí tem uma galera gritando,",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 3202.64,
+"c1": 3203.17,
+"ctx": "eu começo a gritar, eu fico roco. ⟦⟧ Mas teve uma hora lá que as",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 3228.64,
+"c1": 3229.2,
+"ctx": "quando você olha no negócio, você fala, ⟦⟧ véi, eu não tenho noção de que",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 3235.81,
+"c1": 3235.9,
+"ctx": "não sei, não futei noção, cara. Exatamente, ⟦e⟧ é tipo assim, eu perguntei um outro",
+"sobre": 0.09
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 3243.97,
+"c1": 3243.97,
+"ctx": "não tem ideia aqui no Brasil o ⟦que⟧ que é, e aí tem uma letra",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 3254.84,
+"c1": 3255.55,
+"ctx": "eu lê isso aí né tipo o ⟦⟧ que doideira né é eles provavelmente sabem",
+"sobre": 0.17
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 3260.21,
+"c1": 3260.65,
+"ctx": "porque o B que vocês têm aqui ⟦⟧ é, não, porque eles falam inglês, né,",
+"sobre": 0.44
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 3292.77,
+"c1": 3294.38,
+"ctx": "que mora nos Estados Unidos, ela fala ⟦seis línguas,⟧ seis línguas, eu falei assim mano, na",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 3345.89,
+"c1": 3346.75,
+"ctx": "Eles falavam pelo menos duas, três línguas, ⟦todos eles,⟧ todos eles. Eles tem o que eles",
+"sobre": 0.34
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 3355.31,
+"c1": 3355.7,
+"ctx": "tenham uma língua deles e aí às ⟦⟧ vezes a língua deles tem dialetos dentro,",
+"sobre": 0.39
+},
+{
+"faixa": "bru",
+"tipo": "é isso",
+"c0": 3356.23,
+"c1": 3358.12,
+"ctx": "eles chamam lá de um dialeto deles ⟦e isso,⟧ o que eu ia falar cara. Ah,",
+"sobre": 1.63
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 3359.14,
+"c1": 3359.9,
+"ctx": "lá de um dialeto deles e isso, ⟦⟧ o que eu ia falar cara. Ah,",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 3360.94,
+"c1": 3361.55,
+"ctx": "lá de um dialeto deles e isso, ⟦⟧ o que eu ia falar cara. Ah,",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 3367.92,
+"c1": 3368.02,
+"ctx": "lá, né, quando a gente morou fora. ⟦E⟧ é sabe que na Nigéria, a galera",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 3396.2,
+"c1": 3396.6,
+"ctx": "comum, aí eles falam. Então, por exemplo, ⟦⟧ não é inglês, porque E se você",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 3506.4,
+"c1": 3506.97,
+"ctx": "Aqui a gente tem cultura para caramba, ⟦⟧ mas é, mas todo mundo fala português,",
+"sobre": 0
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 3509.15,
+"c1": 3509.32,
+"ctx": "mas todo mundo fala português, né? Aí ⟦a gente⟧ A gente tem variação dentro de português,",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "é isso",
+"c0": 3516.84,
+"c1": 3517.76,
+"ctx": "de jeito em um, sim, loucura né, ⟦é isso,⟧ aí Felipe, contei a festa toda, fui",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 3520.65,
+"c1": 3521.08,
+"ctx": "Felipe, contei a festa toda, fui embora ⟦⟧ três e meia da manhã, cantei no",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "é isso",
+"c0": 3595.1,
+"c1": 3600.58,
+"ctx": "bom demais Sepa é bom demais nossa ⟦é isso⟧ por que é isso, Felipe? Nossa, é",
+"sobre": 2.83
+},
+{
+"faixa": "bru",
+"tipo": "é isso",
+"c0": 3602.92,
+"c1": 3603.5,
+"ctx": "bom demais nossa é isso por que ⟦é isso,⟧ Felipe? Nossa, é ser top demais, ser",
+"sobre": 0.06
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 3628.84,
+"c1": 3630.63,
+"ctx": "por que é isso, Felipe? Nossa, é ⟦ser top demais,⟧ ser top demais. Entende tudo, Felipe. É",
+"sobre": 0.53
+},
+{
+"faixa": "fel",
+"tipo": "repetição",
+"c0": 3632.99,
+"c1": 3634.6,
+"ctx": "da firma tem de tudo, hein, Bruno? ⟦Tem de tudo.⟧ Tem de tudo. Mas onde que os",
+"sobre": 0.76
+},
+{
+"faixa": "bru",
+"tipo": "é isso",
+"c0": 3640.64,
+"c1": 3641.29,
+"ctx": "demais, ser top demais. Entende tudo, Felipe. ⟦É isso⟧ aí, Felipe, belo gancho. Se você não",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 3671.79,
+"c1": 3672.26,
+"ctx": "fala. Na verdade eu que vos falo. ⟦⟧ Então uso o Instagram para interagir com",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 3725.49,
+"c1": 3725.94,
+"ctx": "no Deezer, no Apple, aonde você foi, ⟦⟧ a gente tá lá com o SpotCast",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 3757.56,
+"c1": 3758.14,
+"ctx": "me mandou a mensagem aqui, ó. Deu ⟦⟧ pau no meu áudio? Acaba o episódio",
+"sobre": 0
+},
+{
+"faixa": "bru",
+"tipo": "é isso",
+"c0": 3779.43,
+"c1": 3780.09,
+"ctx": "ame ele. Ter filho é muito bom. ⟦É isso.⟧ Deus abençoe vocês. Tchau. Sobe o som,",
+"sobre": 0
+}
+]

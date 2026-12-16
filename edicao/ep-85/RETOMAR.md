@@ -49,3 +49,5 @@ candidatos/ruídos → página do mapa.
 - 16/12: ele ouviu e disse "Aprovado" no chat. Gerando o corte 2 = corte 1 + começo novo (opção A), sem outros ajustes.
 
 - 16/12: **CORTE 2 É O FINAL** (60:36, -16,0 LUFS, -2,6 dBTP): `Episódio 85 - corte 2 (normalizado).mp3`. Igual ao corte 1 aprovado, só com o começo da opção A. Falta a capa; depois /publicar-episodio-vtnsc. Corte 1 e prévias 1 e 2 só saem do disco com o ok dele.
+
+- Corte 1 e prévias na Lixeira (ok dele, 16/12). Título e descrição passados pra ele mandar pra Paula fazer a capa.

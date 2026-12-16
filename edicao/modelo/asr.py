@@ -2,12 +2,13 @@
 import json, sys, numpy as np, soundfile as sf, scipy.signal as ss
 from faster_whisper import WhisperModel
 SR = 44100; CH = 600; OV = 3
-m = WhisperModel('small', device='cpu', compute_type='int8', cpu_threads=4)
+m = WhisperModel('small', device='cpu', compute_type='int8', cpu_threads=3)
 for tr in ('fel', 'bru'):
     info = sf.info(f'{tr}_d.wav'); dur = info.frames / SR; words = []; a = 0.0
     while a < dur:
         b = min(dur, a + CH + OV)
         x, _ = sf.read(f'{tr}_d.wav', start=int(a * SR), stop=int(b * SR), dtype='float32')
+        x = x.mean(1) if x.ndim == 2 else x
         x16 = ss.resample_poly(x, 160, 441).astype('float32')
         segs, _ = m.transcribe(x16, language='pt', word_timestamps=True, vad_filter=True,
                                condition_on_previous_text=False, initial_prompt='Éee, é, hã, tipo, né, eu eu, de de.')

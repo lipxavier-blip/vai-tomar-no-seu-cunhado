@@ -12,7 +12,9 @@ Copiar esta pasta para `edicao/ep-NN/` e rodar lá dentro.
 1. `bash stems.sh` → `fel_p.wav`, `bru_p.wav`
 2. `bash denoise.sh` → `fel_d.wav`, `bru_d.wav` (nf e notch medidos por episódio)
 3. Preencher o topo de `edit.py` (cortes, finos, vinheta, alertas, efeitos, blocos, tchau)
-4. `EP=NN V=1 nice -n 19 bash master.sh` → `Episódio NN - corte 1 (normalizado).mp3` + `mapa.json`
-5. `EP=NN V=1 python3 previas.py` → `prévias corte 1/`
+4. `EP=NN V=1 FAIXA=m bash render_leve.sh` → `Episódio NN - corte 1 (normalizado).mp3` + `mapa.json` + medição das trilhas + `prévias corte 1/`
+
+O `edit.py` trabalha em pedaços e usa ~180 MB (desde o 85). Os valores no topo dele são os do ep 85: trocar todos.
+`master.sh` + `edit_memoria_cheia.py` (renomear pra `edit.py`) é a versão antiga, que carrega o episódio inteiro na memória e travou o Mac; só se precisar de `BEEPS`.
 
 `ep-80/` é o episódio real que originou o modelo (lá a saída ainda usava o Outro do prettyjohn1).
