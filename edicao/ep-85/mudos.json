@@ -1,0 +1,6150 @@
+{
+"fel": [
+[
+0.68,
+0.94,
+"Speech",
+"mudo"
+],
+[
+2.46,
+2.64,
+"Speech",
+"fica (fala forte)"
+],
+[
+6.62,
+7.0,
+"Speech",
+"mudo"
+],
+[
+8.54,
+8.66,
+"Speech",
+"fica (fala forte)"
+],
+[
+16.88,
+17.0,
+"Speech",
+"fica (fala forte)"
+],
+[
+22.12,
+22.62,
+"Speech",
+"fica (fala forte)"
+],
+[
+23.88,
+24.02,
+"Sound effect",
+"mudo"
+],
+[
+31.26,
+31.44,
+"Sound effect",
+"mudo"
+],
+[
+37.06,
+37.22,
+"Speech",
+"mudo"
+],
+[
+40.32,
+40.88,
+"Speech",
+"fica (fala forte)"
+],
+[
+43.68,
+44.06,
+"Speech",
+"mudo"
+],
+[
+46.6,
+46.8,
+"Speech",
+"fica (fala forte)"
+],
+[
+50.1,
+50.42,
+"Speech",
+"fica (fala forte)"
+],
+[
+55.32,
+55.58,
+"Speech",
+"fica (fala forte)"
+],
+[
+60.56,
+60.74,
+"Speech",
+"fica (fala forte)"
+],
+[
+62.52,
+62.7,
+"Speech",
+"mudo"
+],
+[
+62.88,
+63.0,
+"Sigh",
+"mudo"
+],
+[
+65.96,
+66.32,
+"Speech",
+"mudo"
+],
+[
+69.86,
+70.24,
+"Throat clearing",
+"fica (palavras: E aí E aí)"
+],
+[
+71.68,
+72.04,
+"Speech",
+"fica (fala forte)"
+],
+[
+77.06,
+77.18,
+"Speech",
+"fica (fala forte)"
+],
+[
+95.26,
+96.48,
+"Speech",
+"fica (fala forte)"
+],
+[
+108.4,
+108.78,
+"Speech",
+"mudo"
+],
+[
+119.82,
+120.04,
+"Speech",
+"mudo"
+],
+[
+132.06,
+132.18,
+"Clicking",
+"mudo"
+],
+[
+134.4,
+134.58,
+"Sound effect",
+"mudo"
+],
+[
+155.66,
+155.8,
+"Speech",
+"mudo"
+],
+[
+157.52,
+160.04,
+"Speech",
+"mudo"
+],
+[
+165.02,
+165.22,
+"Speech",
+"fica (fala forte)"
+],
+[
+165.72,
+166.18,
+"Speech",
+"fica (fala forte)"
+],
+[
+173.44,
+173.56,
+"Speech",
+"mudo"
+],
+[
+176.3,
+176.6,
+"Sigh",
+"mudo"
+],
+[
+188.32,
+188.56,
+"Clicking",
+"mudo"
+],
+[
+193.68,
+194.54,
+"Speech",
+"fica (fala forte)"
+],
+[
+195.1,
+195.24,
+"Heart sounds, heartbeat",
+"mudo"
+],
+[
+196.74,
+196.88,
+"Speech",
+"fica (palavras: Até a próxima!)"
+],
+[
+201.02,
+201.14,
+"Music",
+"mudo"
+],
+[
+241.72,
+242.18,
+"Speech",
+"fica (fala forte)"
+],
+[
+243.34,
+243.5,
+"Speech",
+"fica (fala forte)"
+],
+[
+245.4,
+246.24,
+"Gasp",
+"mudo"
+],
+[
+257.42,
+257.62,
+"Heart sounds, heartbeat",
+"mudo"
+],
+[
+259.32,
+259.52,
+"Speech",
+"fica (fala forte)"
+],
+[
+259.84,
+260.22,
+"Gasp",
+"mudo"
+],
+[
+261.5,
+262.42,
+"Speech",
+"fica (fala forte)"
+],
+[
+270.34,
+270.6,
+"Speech",
+"fica (fala forte)"
+],
+[
+275.18,
+275.84,
+"Gasp",
+"mudo"
+],
+[
+281.38,
+281.66,
+"Gasp",
+"mudo"
+],
+[
+283.26,
+283.64,
+"Gasp",
+"mudo"
+],
+[
+285.44,
+285.68,
+"Speech",
+"mudo"
+],
+[
+286.18,
+286.62,
+"Speech",
+"fica (fala forte)"
+],
+[
+290.58,
+290.94,
+"Speech",
+"fica (fala forte)"
+],
+[
+381.1,
+381.36,
+"Speech",
+"mudo"
+],
+[
+386.7,
+387.14,
+"Speech",
+"fica (fala forte)"
+],
+[
+389.38,
+389.54,
+"Speech",
+"mudo"
+],
+[
+403.02,
+403.34,
+"Speech",
+"mudo"
+],
+[
+408.78,
+409.28,
+"Gasp",
+"mudo"
+],
+[
+414.2,
+414.48,
+"Speech",
+"fica (fala forte)"
+],
+[
+444.58,
+444.74,
+"Speech",
+"fica (fala forte)"
+],
+[
+463.26,
+464.3,
+"Speech",
+"fica (fala forte)"
+],
+[
+466.16,
+466.46,
+"Throat clearing",
+"mudo"
+],
+[
+467.6,
+467.8,
+"Speech",
+"mudo"
+],
+[
+469.46,
+469.6,
+"Speech",
+"mudo"
+],
+[
+471.92,
+472.14,
+"Speech",
+"fica (fala forte)"
+],
+[
+478.64,
+478.76,
+"Speech",
+"fica (fala forte)"
+],
+[
+486.4,
+486.54,
+"Speech",
+"fica (fala forte)"
+],
+[
+492.26,
+492.44,
+"Speech",
+"fica (fala forte)"
+],
+[
+495.18,
+495.3,
+"Heart sounds, heartbeat",
+"mudo"
+],
+[
+495.6,
+495.76,
+"Sound effect",
+"mudo"
+],
+[
+510.3,
+510.48,
+"Speech",
+"mudo"
+],
+[
+523.4,
+523.68,
+"Speech",
+"mudo"
+],
+[
+524.16,
+524.38,
+"Speech",
+"mudo"
+],
+[
+548.98,
+549.24,
+"Speech",
+"mudo"
+],
+[
+556.58,
+556.94,
+"Speech",
+"mudo"
+],
+[
+562.92,
+563.14,
+"Speech",
+"fica (fala forte)"
+],
+[
+571.24,
+571.42,
+"Heart sounds, heartbeat",
+"mudo"
+],
+[
+571.6,
+571.94,
+"Speech",
+"fica (fala forte)"
+],
+[
+573.36,
+573.56,
+"Speech",
+"fica (fala forte)"
+],
+[
+577.28,
+577.62,
+"Speech",
+"mudo"
+],
+[
+612.5,
+612.66,
+"Speech",
+"mudo"
+],
+[
+636.62,
+638.0,
+"Gasp",
+"mudo"
+],
+[
+640.46,
+641.02,
+"Speech",
+"fica (fala forte)"
+],
+[
+641.84,
+642.18,
+"Grunt",
+"fica (palavras: E-e-e-e-e...)"
+],
+[
+648.66,
+648.9,
+"Speech",
+"mudo"
+],
+[
+649.76,
+649.92,
+"Speech",
+"fica (fala forte)"
+],
+[
+685.38,
+685.5,
+"Music",
+"mudo"
+],
+[
+689.88,
+690.02,
+"Speech",
+"mudo"
+],
+[
+690.66,
+690.82,
+"Speech",
+"mudo"
+],
+[
+690.98,
+691.88,
+"Speech",
+"fica (fala forte)"
+],
+[
+696.84,
+697.66,
+"Beatboxing",
+"mudo"
+],
+[
+701.16,
+701.36,
+"Speech",
+"fica (fala forte)"
+],
+[
+728.64,
+729.38,
+"Beatboxing",
+"mudo"
+],
+[
+758.44,
+758.78,
+"Speech",
+"fica (fala forte)"
+],
+[
+777.48,
+779.22,
+"Throat clearing",
+"mudo"
+],
+[
+779.34,
+780.0,
+"Grunt",
+"mudo"
+],
+[
+780.92,
+781.46,
+"Beatboxing",
+"mudo"
+],
+[
+782.1,
+782.52,
+"Sound effect",
+"mudo"
+],
+[
+782.64,
+783.68,
+"Throat clearing",
+"mudo"
+],
+[
+790.84,
+791.02,
+"Speech",
+"fica (fala forte)"
+],
+[
+791.16,
+791.38,
+"Speech",
+"fica (fala forte)"
+],
+[
+830.06,
+830.74,
+"Speech",
+"fica (fala forte)"
+],
+[
+834.06,
+834.18,
+"Speech",
+"fica (fala forte)"
+],
+[
+889.1,
+890.14,
+"Throat clearing",
+"mudo"
+],
+[
+890.3,
+890.82,
+"Sound effect",
+"mudo"
+],
+[
+891.42,
+891.94,
+"Gasp",
+"mudo"
+],
+[
+894.5,
+894.88,
+"Speech",
+"fica (fala forte)"
+],
+[
+910.56,
+911.2,
+"Sigh",
+"mudo"
+],
+[
+965.86,
+966.02,
+"Speech",
+"fica (fala forte)"
+],
+[
+989.18,
+989.32,
+"Gasp",
+"mudo"
+],
+[
+1024.68,
+1024.98,
+"Speech",
+"mudo"
+],
+[
+1080.44,
+1080.84,
+"Speech",
+"fica (fala forte)"
+],
+[
+1087.64,
+1088.12,
+"Speech",
+"fica (fala forte)"
+],
+[
+1102.18,
+1103.18,
+"Speech",
+"fica (fala forte)"
+],
+[
+1120.8,
+1121.88,
+"Groan",
+"mudo"
+],
+[
+1122.08,
+1122.34,
+"Speech",
+"mudo"
+],
+[
+1136.74,
+1137.1,
+"Speech",
+"fica (fala forte)"
+],
+[
+1140.7,
+1141.1,
+"Speech",
+"fica (fala forte)"
+],
+[
+1144.04,
+1144.7,
+"Speech",
+"fica (fala forte)"
+],
+[
+1147.06,
+1148.96,
+"Sigh",
+"mudo"
+],
+[
+1153.46,
+1153.62,
+"Speech",
+"mudo"
+],
+[
+1159.8,
+1160.16,
+"Speech",
+"fica (fala forte)"
+],
+[
+1192.2,
+1192.48,
+"Speech",
+"fica (fala forte)"
+],
+[
+1194.02,
+1194.36,
+"Speech",
+"mudo"
+],
+[
+1215.94,
+1216.1,
+"Music",
+"mudo"
+],
+[
+1226.38,
+1226.52,
+"Speech",
+"fica (palavras: O que é isso?)"
+],
+[
+1244.88,
+1245.16,
+"Speech",
+"fica (fala forte)"
+],
+[
+1251.12,
+1252.54,
+"Sound effect",
+"mudo"
+],
+[
+1252.66,
+1253.58,
+"Throat clearing",
+"mudo"
+],
+[
+1256.24,
+1258.04,
+"Snicker",
+"fica (risada)"
+],
+[
+1266.42,
+1267.04,
+"Speech",
+"fica (fala forte)"
+],
+[
+1296.94,
+1297.18,
+"Speech",
+"mudo"
+],
+[
+1326.52,
+1327.92,
+"Gasp",
+"mudo"
+],
+[
+1329.42,
+1330.06,
+"Sound effect",
+"fica (palavras: Ha, ha, ha!)"
+],
+[
+1331.36,
+1331.7,
+"Sound effect",
+"mudo"
+],
+[
+1332.12,
+1333.0,
+"Sigh",
+"fica (palavras: E-e-e...)"
+],
+[
+1360.62,
+1360.86,
+"Gasp",
+"fica (palavras: E aí)"
+],
+[
+1371.44,
+1372.22,
+"Gasp",
+"mudo"
+],
+[
+1375.64,
+1376.0,
+"Speech",
+"fica (fala forte)"
+],
+[
+1388.24,
+1388.8,
+"Speech",
+"fica (fala forte)"
+],
+[
+1412.4,
+1412.82,
+"Speech",
+"fica (fala forte)"
+],
+[
+1428.5,
+1428.92,
+"Speech",
+"fica (fala forte)"
+],
+[
+1452.4,
+1454.26,
+"Speech",
+"mudo"
+],
+[
+1454.42,
+1454.54,
+"Speech",
+"fica (fala forte)"
+],
+[
+1457.42,
+1457.6,
+"Speech",
+"fica (fala forte)"
+],
+[
+1470.74,
+1471.02,
+"Gasp",
+"mudo"
+],
+[
+1492.14,
+1492.74,
+"Speech",
+"fica (fala forte)"
+],
+[
+1501.98,
+1502.4,
+"Speech",
+"fica (fala forte)"
+],
+[
+1519.1,
+1519.5,
+"Speech",
+"fica (fala forte)"
+],
+[
+1524.74,
+1524.88,
+"Speech",
+"fica (fala forte)"
+],
+[
+1580.52,
+1580.72,
+"Speech",
+"fica (fala forte)"
+],
+[
+1594.38,
+1594.76,
+"Speech",
+"fica (fala forte)"
+],
+[
+1597.44,
+1597.76,
+"Speech",
+"fica (fala forte)"
+],
+[
+1624.48,
+1624.64,
+"Speech",
+"fica (fala forte)"
+],
+[
+1632.56,
+1632.7,
+"Sound effect",
+"mudo"
+],
+[
+1648.92,
+1651.1,
+"Sound effect",
+"mudo"
+],
+[
+1691.6,
+1691.84,
+"Gasp",
+"fica (palavras: O que?)"
+],
+[
+1694.06,
+1694.46,
+"Snicker",
+"fica (risada)"
+],
+[
+1694.72,
+1695.6,
+"Sigh",
+"fica (palavras: e aí e aí e aí)"
+],
+[
+1703.3,
+1703.58,
+"Speech",
+"mudo"
+],
+[
+1703.84,
+1703.96,
+"Speech",
+"mudo"
+],
+[
+1737.14,
+1737.52,
+"Speech",
+"fica (fala forte)"
+],
+[
+1774.02,
+1774.3,
+"Speech",
+"fica (fala forte)"
+],
+[
+1808.16,
+1808.3,
+"Speech",
+"mudo"
+],
+[
+1813.12,
+1813.44,
+"Speech",
+"fica (palavras: no próximo vídeo.)"
+],
+[
+1823.0,
+1824.76,
+"Speech",
+"mudo"
+],
+[
+1824.88,
+1825.2,
+"Speech",
+"mudo"
+],
+[
+1831.18,
+1831.32,
+"Throat clearing",
+"mudo"
+],
+[
+1832.46,
+1832.58,
+"Heart sounds, heartbeat",
+"mudo"
+],
+[
+1846.12,
+1846.4,
+"Speech",
+"fica (fala forte)"
+],
+[
+1852.06,
+1852.2,
+"Speech",
+"fica (fala forte)"
+],
+[
+1853.34,
+1853.5,
+"Gasp",
+"mudo"
+],
+[
+1854.0,
+1854.8,
+"Throat clearing",
+"mudo"
+],
+[
+1855.42,
+1855.68,
+"Sigh",
+"mudo"
+],
+[
+1858.98,
+1859.92,
+"Fart",
+"mudo"
+],
+[
+1860.42,
+1861.1,
+"Speech",
+"fica (fala forte)"
+],
+[
+1876.68,
+1876.96,
+"Speech",
+"fica (fala forte)"
+],
+[
+1881.98,
+1882.32,
+"Speech",
+"fica (fala forte)"
+],
+[
+1883.14,
+1883.3,
+"Speech",
+"fica (fala forte)"
+],
+[
+1907.98,
+1908.36,
+"Speech",
+"fica (fala forte)"
+],
+[
+1935.16,
+1935.64,
+"Speech",
+"fica (fala forte)"
+],
+[
+1946.66,
+1947.0,
+"Speech",
+"fica (fala forte)"
+],
+[
+1965.96,
+1966.84,
+"Sound effect",
+"mudo"
+],
+[
+1975.04,
+1975.4,
+"Speech",
+"fica (fala forte)"
+],
+[
+1983.2,
+1983.34,
+"Music",
+"mudo"
+],
+[
+1985.56,
+1986.54,
+"Gasp",
+"mudo"
+],
+[
+1986.68,
+1987.42,
+"Sound effect",
+"mudo"
+],
+[
+1987.68,
+1988.08,
+"Gasp",
+"mudo"
+],
+[
+1990.08,
+1991.24,
+"Speech",
+"mudo"
+],
+[
+1991.66,
+1991.84,
+"Sound effect",
+"mudo"
+],
+[
+1994.2,
+1994.64,
+"Speech",
+"fica (fala forte)"
+],
+[
+2007.06,
+2007.88,
+"Speech",
+"fica (fala forte)"
+],
+[
+2009.22,
+2009.5,
+"Speech",
+"fica (fala forte)"
+],
+[
+2011.52,
+2012.24,
+"Beatboxing",
+"mudo"
+],
+[
+2012.36,
+2012.64,
+"Gasp",
+"mudo"
+],
+[
+2040.9,
+2041.48,
+"Speech",
+"fica (fala forte)"
+],
+[
+2044.72,
+2045.0,
+"Speech",
+"fica (fala forte)"
+],
+[
+2059.7,
+2060.38,
+"Speech",
+"fica (fala forte)"
+],
+[
+2060.98,
+2061.1,
+"Gasp",
+"mudo"
+],
+[
+2068.42,
+2068.62,
+"Heart sounds, heartbeat",
+"mudo"
+],
+[
+2074.38,
+2075.0,
+"Sigh",
+"mudo"
+],
+[
+2076.64,
+2076.78,
+"Speech",
+"fica (fala forte)"
+],
+[
+2077.52,
+2077.7,
+"Speech",
+"mudo"
+],
+[
+2078.74,
+2079.02,
+"Grunt",
+"mudo"
+],
+[
+2080.48,
+2080.62,
+"Sigh",
+"mudo"
+],
+[
+2086.78,
+2086.94,
+"Speech",
+"fica (fala forte)"
+],
+[
+2090.64,
+2090.78,
+"Speech",
+"mudo"
+],
+[
+2095.46,
+2096.04,
+"Speech",
+"fica (fala forte)"
+],
+[
+2102.58,
+2103.1,
+"Speech",
+"fica (palavras: O que é isso?)"
+],
+[
+2107.12,
+2107.58,
+"Speech",
+"fica (fala forte)"
+],
+[
+2113.28,
+2113.94,
+"Speech",
+"fica (fala forte)"
+],
+[
+2115.42,
+2115.56,
+"Speech",
+"mudo"
+],
+[
+2115.76,
+2116.02,
+"Speech",
+"fica (fala forte)"
+],
+[
+2129.98,
+2131.98,
+"Throat clearing",
+"mudo"
+],
+[
+2135.9,
+2136.26,
+"Speech",
+"fica (fala forte)"
+],
+[
+2141.0,
+2141.38,
+"Speech",
+"fica (fala forte)"
+],
+[
+2141.8,
+2141.94,
+"Speech",
+"mudo"
+],
+[
+2148.36,
+2148.48,
+"Sound effect",
+"mudo"
+],
+[
+2152.7,
+2153.18,
+"Speech",
+"fica (fala forte)"
+],
+[
+2153.38,
+2153.5,
+"Speech",
+"mudo"
+],
+[
+2156.3,
+2157.06,
+"Speech",
+"fica (fala forte)"
+],
+[
+2160.64,
+2160.82,
+"Throat clearing",
+"mudo"
+],
+[
+2165.16,
+2165.34,
+"Speech",
+"fica (fala forte)"
+],
+[
+2170.8,
+2170.96,
+"Speech",
+"mudo"
+],
+[
+2198.98,
+2199.54,
+"Speech",
+"fica (fala forte)"
+],
+[
+2208.1,
+2208.44,
+"Speech",
+"fica (fala forte)"
+],
+[
+2218.24,
+2219.8,
+"Throat clearing",
+"fica (palavras: O que?)"
+],
+[
+2235.86,
+2236.32,
+"Speech",
+"fica (fala forte)"
+],
+[
+2249.8,
+2250.02,
+"Speech",
+"fica (palavras: Um abraço e até a próxima.)"
+],
+[
+2250.82,
+2251.78,
+"Speech",
+"fica (fala forte)"
+],
+[
+2266.38,
+2266.64,
+"Speech",
+"fica (fala forte)"
+],
+[
+2271.74,
+2272.72,
+"Speech",
+"fica (fala forte)"
+],
+[
+2273.78,
+2274.62,
+"Speech",
+"fica (fala forte)"
+],
+[
+2284.04,
+2284.18,
+"Speech",
+"fica (fala forte)"
+],
+[
+2291.96,
+2292.22,
+"Speech",
+"mudo"
+],
+[
+2296.58,
+2296.76,
+"Stomach rumble",
+"mudo"
+],
+[
+2314.98,
+2315.5,
+"Speech",
+"fica (fala forte)"
+],
+[
+2321.38,
+2322.04,
+"Speech",
+"mudo"
+],
+[
+2329.86,
+2330.4,
+"Speech",
+"fica (fala forte)"
+],
+[
+2340.26,
+2341.16,
+"Speech",
+"fica (fala forte)"
+],
+[
+2342.16,
+2342.72,
+"Sigh",
+"mudo"
+],
+[
+2342.92,
+2343.26,
+"Speech",
+"mudo"
+],
+[
+2366.02,
+2366.2,
+"Speech",
+"fica (fala forte)"
+],
+[
+2374.02,
+2374.76,
+"Speech",
+"fica (fala forte)"
+],
+[
+2380.06,
+2381.16,
+"Throat clearing",
+"mudo"
+],
+[
+2381.56,
+2381.96,
+"Throat clearing",
+"mudo"
+],
+[
+2392.84,
+2393.08,
+"Speech",
+"mudo"
+],
+[
+2403.62,
+2405.56,
+"Snicker",
+"fica (risada)"
+],
+[
+2406.06,
+2406.2,
+"Throat clearing",
+"fica (palavras: E aí e aí)"
+],
+[
+2426.36,
+2426.98,
+"Sound effect",
+"mudo"
+],
+[
+2427.74,
+2428.06,
+"Sigh",
+"mudo"
+],
+[
+2437.14,
+2437.46,
+"Speech",
+"fica (fala forte)"
+],
+[
+2438.66,
+2438.82,
+"Speech",
+"fica (palavras: e aí e aí e aí e aí e aí)"
+],
+[
+2451.6,
+2451.78,
+"Grunt",
+"mudo"
+],
+[
+2479.82,
+2480.58,
+"Gasp",
+"mudo"
+],
+[
+2481.9,
+2482.1,
+"Speech",
+"fica (palavras: Um, dois, três!)"
+],
+[
+2484.96,
+2486.18,
+"Gasp",
+"mudo"
+],
+[
+2489.26,
+2490.02,
+"Speech",
+"fica (fala forte)"
+],
+[
+2505.86,
+2506.28,
+"Speech",
+"mudo"
+],
+[
+2507.28,
+2507.48,
+"Speech",
+"mudo"
+],
+[
+2515.48,
+2515.9,
+"Speech",
+"fica (fala forte)"
+],
+[
+2517.9,
+2518.02,
+"Speech",
+"fica (palavras: Muito bom.)"
+],
+[
+2519.1,
+2519.28,
+"Speech",
+"mudo"
+],
+[
+2520.88,
+2521.04,
+"Speech",
+"fica (palavras: Até a próxima!)"
+],
+[
+2524.48,
+2524.94,
+"Speech",
+"fica (fala forte)"
+],
+[
+2532.96,
+2533.92,
+"Gasp",
+"mudo"
+],
+[
+2534.98,
+2537.06,
+"Gasp",
+"mudo"
+],
+[
+2538.12,
+2539.02,
+"Throat clearing",
+"fica (palavras: O que é isso?)"
+],
+[
+2547.7,
+2548.0,
+"Heart sounds, heartbeat",
+"mudo"
+],
+[
+2549.54,
+2549.94,
+"Speech",
+"fica (fala forte)"
+],
+[
+2620.3,
+2620.46,
+"Speech",
+"mudo"
+],
+[
+2620.58,
+2621.24,
+"Speech",
+"fica (fala forte)"
+],
+[
+2625.04,
+2625.34,
+"Speech",
+"fica (fala forte)"
+],
+[
+2628.12,
+2628.5,
+"Speech",
+"fica (fala forte)"
+],
+[
+2639.76,
+2639.9,
+"Speech",
+"fica (fala forte)"
+],
+[
+2641.72,
+2642.02,
+"Speech",
+"fica (fala forte)"
+],
+[
+2655.72,
+2655.88,
+"Speech",
+"fica (fala forte)"
+],
+[
+2657.52,
+2657.98,
+"Speech",
+"fica (fala forte)"
+],
+[
+2658.52,
+2658.66,
+"Speech",
+"mudo"
+],
+[
+2665.2,
+2665.32,
+"Heart sounds, heartbeat",
+"mudo"
+],
+[
+2699.06,
+2699.2,
+"Heart sounds, heartbeat",
+"mudo"
+],
+[
+2706.28,
+2706.42,
+"Speech",
+"mudo"
+],
+[
+2708.62,
+2709.32,
+"Speech",
+"fica (fala forte)"
+],
+[
+2724.92,
+2725.18,
+"Speech",
+"fica (fala forte)"
+],
+[
+2743.1,
+2743.26,
+"Sigh",
+"mudo"
+],
+[
+2743.6,
+2743.86,
+"Speech",
+"mudo"
+],
+[
+2745.94,
+2746.12,
+"Grunt",
+"mudo"
+],
+[
+2746.26,
+2747.04,
+"Speech",
+"mudo"
+],
+[
+2751.48,
+2751.96,
+"Gasp",
+"mudo"
+],
+[
+2756.14,
+2756.32,
+"Speech",
+"mudo"
+],
+[
+2773.04,
+2773.28,
+"Speech",
+"fica (fala forte)"
+],
+[
+2773.98,
+2774.2,
+"Sound effect",
+"mudo"
+],
+[
+2780.54,
+2780.72,
+"Speech",
+"fica (fala forte)"
+],
+[
+2796.18,
+2796.48,
+"Speech",
+"fica (fala forte)"
+],
+[
+2809.84,
+2810.32,
+"Speech",
+"fica (fala forte)"
+],
+[
+2820.76,
+2821.36,
+"Speech",
+"fica (fala forte)"
+],
+[
+2852.42,
+2852.6,
+"Speech",
+"mudo"
+],
+[
+2860.0,
+2860.14,
+"Speech",
+"mudo"
+],
+[
+2861.1,
+2861.34,
+"Music",
+"mudo"
+],
+[
+2861.54,
+2862.26,
+"Music",
+"mudo"
+],
+[
+2866.2,
+2867.66,
+"Speech",
+"fica (fala forte)"
+],
+[
+2870.84,
+2870.98,
+"Speech",
+"fica (fala forte)"
+],
+[
+2877.64,
+2878.06,
+"Speech",
+"fica (fala forte)"
+],
+[
+2878.72,
+2878.86,
+"Speech",
+"fica (fala forte)"
+],
+[
+2893.04,
+2893.24,
+"Speech",
+"fica (fala forte)"
+],
+[
+2893.68,
+2893.84,
+"Oink",
+"mudo"
+],
+[
+2906.18,
+2906.36,
+"Speech",
+"mudo"
+],
+[
+2929.18,
+2929.56,
+"Speech",
+"fica (fala forte)"
+],
+[
+2930.44,
+2931.76,
+"Speech",
+"fica (fala forte)"
+],
+[
+2939.32,
+2939.6,
+"Speech",
+"mudo"
+],
+[
+2943.42,
+2943.86,
+"Speech",
+"fica (fala forte)"
+],
+[
+2945.3,
+2945.52,
+"Speech",
+"fica (fala forte)"
+],
+[
+2957.22,
+2957.5,
+"Speech",
+"fica (fala forte)"
+],
+[
+2959.96,
+2960.26,
+"Speech",
+"fica (fala forte)"
+],
+[
+2966.6,
+2967.08,
+"Speech",
+"fica (fala forte)"
+],
+[
+2968.1,
+2968.42,
+"Speech",
+"fica (fala forte)"
+],
+[
+2971.38,
+2971.54,
+"Speech",
+"mudo"
+],
+[
+2971.66,
+2971.94,
+"Gasp",
+"mudo"
+],
+[
+2972.4,
+2972.56,
+"Gasp",
+"mudo"
+],
+[
+2972.94,
+2973.2,
+"Heart sounds, heartbeat",
+"mudo"
+],
+[
+2989.66,
+2990.14,
+"Speech",
+"fica (fala forte)"
+],
+[
+2993.52,
+2993.64,
+"Speech",
+"fica (fala forte)"
+],
+[
+3003.8,
+3005.42,
+"Beatboxing",
+"mudo"
+],
+[
+3005.76,
+3006.58,
+"Throat clearing",
+"mudo"
+],
+[
+3017.74,
+3017.92,
+"Gasp",
+"mudo"
+],
+[
+3024.1,
+3024.6,
+"Speech",
+"fica (fala forte)"
+],
+[
+3043.64,
+3043.76,
+"Speech",
+"mudo"
+],
+[
+3055.28,
+3056.52,
+"Speech",
+"fica (fala forte)"
+],
+[
+3065.64,
+3065.9,
+"Sigh",
+"mudo"
+],
+[
+3073.8,
+3074.02,
+"Speech",
+"fica (fala forte)"
+],
+[
+3081.0,
+3081.42,
+"Gasp",
+"mudo"
+],
+[
+3095.86,
+3096.2,
+"Speech",
+"mudo"
+],
+[
+3097.18,
+3097.36,
+"Speech",
+"fica (fala forte)"
+],
+[
+3107.16,
+3107.32,
+"Speech",
+"fica (palavras: Então, até a próxima!)"
+],
+[
+3118.38,
+3118.62,
+"Speech",
+"fica (fala forte)"
+],
+[
+3124.38,
+3124.6,
+"Speech",
+"fica (fala forte)"
+],
+[
+3129.86,
+3130.12,
+"Speech",
+"mudo"
+],
+[
+3150.56,
+3150.76,
+"Speech",
+"mudo"
+],
+[
+3164.4,
+3164.9,
+"Speech",
+"fica (fala forte)"
+],
+[
+3173.06,
+3173.38,
+"Heart sounds, heartbeat",
+"mudo"
+],
+[
+3177.28,
+3177.44,
+"Sound effect",
+"mudo"
+],
+[
+3214.0,
+3214.22,
+"Heart sounds, heartbeat",
+"mudo"
+],
+[
+3218.92,
+3219.04,
+"Heart sounds, heartbeat",
+"mudo"
+],
+[
+3222.06,
+3222.24,
+"Heart murmur",
+"mudo"
+],
+[
+3222.78,
+3223.04,
+"Music",
+"mudo"
+],
+[
+3223.6,
+3224.06,
+"Speech",
+"fica (fala forte)"
+],
+[
+3224.76,
+3224.92,
+"Music",
+"mudo"
+],
+[
+3230.22,
+3232.16,
+"Gasp",
+"mudo"
+],
+[
+3249.52,
+3250.12,
+"Speech",
+"fica (fala forte)"
+],
+[
+3254.82,
+3255.78,
+"Grunt",
+"mudo"
+],
+[
+3257.7,
+3257.88,
+"Speech",
+"mudo"
+],
+[
+3258.6,
+3259.58,
+"Throat clearing",
+"fica (palavras: O que é isso?)"
+],
+[
+3267.58,
+3268.24,
+"Speech",
+"fica (fala forte)"
+],
+[
+3274.22,
+3274.64,
+"Music",
+"mudo"
+],
+[
+3286.86,
+3287.24,
+"Gasp",
+"mudo"
+],
+[
+3294.2,
+3294.98,
+"Speech",
+"fica (fala forte)"
+],
+[
+3325.26,
+3325.5,
+"Speech",
+"fica (fala forte)"
+],
+[
+3326.58,
+3326.96,
+"Speech",
+"mudo"
+],
+[
+3333.0,
+3333.16,
+"Speech",
+"fica (fala forte)"
+],
+[
+3346.52,
+3346.66,
+"Speech",
+"fica (fala forte)"
+],
+[
+3351.96,
+3352.22,
+"Speech",
+"fica (fala forte)"
+],
+[
+3370.62,
+3370.84,
+"Creak",
+"mudo"
+],
+[
+3373.12,
+3373.88,
+"Speech",
+"fica (fala forte)"
+],
+[
+3384.86,
+3385.02,
+"Sound effect",
+"mudo"
+],
+[
+3391.6,
+3392.34,
+"Speech",
+"fica (fala forte)"
+],
+[
+3403.14,
+3403.82,
+"Speech",
+"fica (fala forte)"
+],
+[
+3427.04,
+3427.26,
+"Sigh",
+"mudo"
+],
+[
+3428.84,
+3429.52,
+"Sound effect",
+"mudo"
+],
+[
+3429.84,
+3435.0,
+"Rumble",
+"mudo"
+],
+[
+3435.28,
+3435.42,
+"Music",
+"mudo"
+],
+[
+3459.28,
+3459.7,
+"Speech",
+"fica (fala forte)"
+],
+[
+3464.78,
+3465.02,
+"Gasp",
+"mudo"
+],
+[
+3468.02,
+3468.16,
+"Speech",
+"fica (fala forte)"
+],
+[
+3472.74,
+3473.14,
+"Speech",
+"fica (palavras: Até a próxima!)"
+],
+[
+3480.74,
+3480.88,
+"Speech",
+"fica (fala forte)"
+],
+[
+3484.08,
+3484.5,
+"Speech",
+"fica (palavras: Até a próxima!)"
+],
+[
+3484.7,
+3484.86,
+"Speech",
+"fica (fala forte)"
+],
+[
+3487.46,
+3487.66,
+"Speech",
+"fica (fala forte)"
+],
+[
+3493.06,
+3493.32,
+"Speech",
+"fica (fala forte)"
+],
+[
+3497.86,
+3498.34,
+"Speech",
+"mudo"
+],
+[
+3507.0,
+3507.22,
+"Speech",
+"mudo"
+],
+[
+3515.58,
+3515.74,
+"Gasp",
+"mudo"
+],
+[
+3517.98,
+3518.42,
+"Gasp",
+"mudo"
+],
+[
+3520.7,
+3520.94,
+"Speech",
+"fica (fala forte)"
+],
+[
+3537.58,
+3538.22,
+"Speech",
+"fica (fala forte)"
+],
+[
+3539.3,
+3539.64,
+"Speech",
+"fica (fala forte)"
+],
+[
+3540.28,
+3540.52,
+"Speech",
+"fica (fala forte)"
+],
+[
+3543.58,
+3544.68,
+"Speech",
+"fica (fala forte)"
+],
+[
+3545.56,
+3545.8,
+"Gasp",
+"mudo"
+],
+[
+3553.32,
+3553.62,
+"Door",
+"mudo"
+],
+[
+3554.84,
+3555.54,
+"Speech",
+"fica (fala forte)"
+],
+[
+3562.94,
+3563.24,
+"Sound effect",
+"mudo"
+],
+[
+3574.32,
+3574.48,
+"Speech",
+"mudo"
+],
+[
+3574.82,
+3575.56,
+"Speech",
+"fica (fala forte)"
+],
+[
+3575.94,
+3576.44,
+"Sigh",
+"mudo"
+],
+[
+3581.28,
+3581.4,
+"Sound effect",
+"mudo"
+],
+[
+3584.56,
+3585.02,
+"Speech",
+"fica (fala forte)"
+],
+[
+3593.14,
+3593.6,
+"Speech",
+"fica (fala forte)"
+],
+[
+3595.16,
+3596.92,
+"Speech",
+"fica (fala forte)"
+],
+[
+3599.7,
+3599.9,
+"Speech",
+"fica (fala forte)"
+],
+[
+3603.14,
+3604.36,
+"Throat clearing",
+"mudo"
+],
+[
+3604.9,
+3605.18,
+"Sigh",
+"mudo"
+],
+[
+3606.66,
+3606.98,
+"Speech",
+"fica (fala forte)"
+],
+[
+3611.14,
+3611.34,
+"Speech",
+"mudo"
+],
+[
+3628.74,
+3628.86,
+"Speech",
+"mudo"
+],
+[
+3629.68,
+3629.8,
+"Speech",
+"fica (fala forte)"
+],
+[
+3630.08,
+3630.24,
+"Speech",
+"fica (fala forte)"
+],
+[
+3635.36,
+3635.48,
+"Speech",
+"mudo"
+],
+[
+3640.64,
+3640.8,
+"Speech",
+"mudo"
+]
+],
+"bru": [
+[
+0.2,
+0.48,
+"Sound effect",
+"mudo"
+],
+[
+12.0,
+12.9,
+"Speech",
+"fica (fala forte)"
+],
+[
+30.08,
+30.24,
+"Speech",
+"fica (fala forte)"
+],
+[
+41.92,
+42.12,
+"Speech",
+"fica (fala forte)"
+],
+[
+48.02,
+48.22,
+"Speech",
+"fica (fala forte)"
+],
+[
+50.24,
+50.42,
+"Sound effect",
+"mudo"
+],
+[
+56.24,
+56.36,
+"Speech",
+"fica (fala forte)"
+],
+[
+58.7,
+58.82,
+"Speech",
+"fica (fala forte)"
+],
+[
+60.66,
+60.84,
+"Speech",
+"fica (fala forte)"
+],
+[
+64.94,
+65.12,
+"Speech",
+"fica (fala forte)"
+],
+[
+68.92,
+69.18,
+"Grunt",
+"mudo"
+],
+[
+69.34,
+70.28,
+"Sigh",
+"mudo"
+],
+[
+70.42,
+71.3,
+"Music",
+"mudo"
+],
+[
+72.62,
+72.78,
+"Speech",
+"fica (fala forte)"
+],
+[
+81.76,
+82.04,
+"Sound effect",
+"mudo"
+],
+[
+87.38,
+87.54,
+"Music",
+"mudo"
+],
+[
+89.14,
+89.44,
+"Gasp",
+"mudo"
+],
+[
+90.7,
+90.98,
+"Sound effect",
+"mudo"
+],
+[
+94.9,
+95.06,
+"Sound effect",
+"mudo"
+],
+[
+98.36,
+98.64,
+"Sound effect",
+"mudo"
+],
+[
+99.82,
+99.98,
+"Speech",
+"mudo"
+],
+[
+100.22,
+100.34,
+"Sound effect",
+"mudo"
+],
+[
+104.94,
+105.1,
+"Music",
+"mudo"
+],
+[
+105.6,
+105.72,
+"Gasp",
+"mudo"
+],
+[
+108.28,
+108.42,
+"Sound effect",
+"mudo"
+],
+[
+110.12,
+110.44,
+"Speech",
+"mudo"
+],
+[
+110.82,
+111.1,
+"Music",
+"mudo"
+],
+[
+111.44,
+111.66,
+"Music",
+"mudo"
+],
+[
+114.94,
+115.08,
+"Speech",
+"mudo"
+],
+[
+117.54,
+117.72,
+"Sound effect",
+"mudo"
+],
+[
+118.22,
+118.5,
+"Music",
+"mudo"
+],
+[
+118.86,
+118.98,
+"Music",
+"mudo"
+],
+[
+121.48,
+121.78,
+"Speech",
+"fica (fala forte)"
+],
+[
+122.24,
+122.42,
+"Music",
+"mudo"
+],
+[
+129.66,
+130.12,
+"Speech",
+"fica (fala forte)"
+],
+[
+133.72,
+133.92,
+"Speech",
+"fica (fala forte)"
+],
+[
+144.22,
+144.42,
+"Speech",
+"mudo"
+],
+[
+155.64,
+155.76,
+"Sigh",
+"mudo"
+],
+[
+157.46,
+158.44,
+"Speech",
+"mudo"
+],
+[
+159.98,
+160.18,
+"Speech",
+"fica (fala forte)"
+],
+[
+193.34,
+193.48,
+"Speech",
+"mudo"
+],
+[
+197.44,
+197.9,
+"Speech",
+"mudo"
+],
+[
+200.36,
+200.72,
+"Speech",
+"mudo"
+],
+[
+221.08,
+221.28,
+"Speech",
+"fica (fala forte)"
+],
+[
+251.56,
+251.9,
+"Speech",
+"fica (fala forte)"
+],
+[
+256.22,
+256.4,
+"Speech",
+"fica (fala forte)"
+],
+[
+258.08,
+260.96,
+"Gasp",
+"mudo"
+],
+[
+261.8,
+261.98,
+"Sigh",
+"mudo"
+],
+[
+262.1,
+262.32,
+"Sigh",
+"mudo"
+],
+[
+269.88,
+270.16,
+"Speech",
+"fica (fala forte)"
+],
+[
+274.64,
+274.78,
+"Speech",
+"fica (fala forte)"
+],
+[
+298.84,
+299.0,
+"Sound effect",
+"mudo"
+],
+[
+299.86,
+300.26,
+"Music",
+"mudo"
+],
+[
+301.24,
+301.44,
+"Music",
+"mudo"
+],
+[
+301.6,
+302.0,
+"Music",
+"mudo"
+],
+[
+302.3,
+302.74,
+"Sound effect",
+"mudo"
+],
+[
+304.4,
+304.6,
+"Speech",
+"fica (fala forte)"
+],
+[
+307.22,
+307.76,
+"Sound effect",
+"mudo"
+],
+[
+309.76,
+309.88,
+"Speech",
+"mudo"
+],
+[
+312.58,
+313.14,
+"Speech",
+"fica (fala forte)"
+],
+[
+315.48,
+315.62,
+"Sound effect",
+"mudo"
+],
+[
+317.1,
+319.1,
+"Snicker",
+"fica (risada)"
+],
+[
+321.02,
+321.22,
+"Sigh",
+"mudo"
+],
+[
+328.96,
+329.26,
+"Sound effect",
+"mudo"
+],
+[
+336.14,
+336.26,
+"Clicking",
+"mudo"
+],
+[
+336.44,
+336.64,
+"Sound effect",
+"mudo"
+],
+[
+341.84,
+342.06,
+"Sound effect",
+"mudo"
+],
+[
+354.6,
+354.94,
+"Sound effect",
+"mudo"
+],
+[
+356.98,
+358.02,
+"Sound effect",
+"mudo"
+],
+[
+358.26,
+360.12,
+"Rumble",
+"mudo"
+],
+[
+360.94,
+361.2,
+"Speech",
+"fica (fala forte)"
+],
+[
+367.44,
+367.84,
+"Music",
+"mudo"
+],
+[
+380.22,
+380.42,
+"Sound effect",
+"mudo"
+],
+[
+380.56,
+381.06,
+"Music",
+"mudo"
+],
+[
+384.32,
+384.5,
+"Gasp",
+"mudo"
+],
+[
+385.58,
+385.74,
+"Music",
+"mudo"
+],
+[
+387.98,
+388.12,
+"Heart murmur",
+"mudo"
+],
+[
+389.92,
+390.12,
+"Speech",
+"fica (fala forte)"
+],
+[
+390.96,
+391.2,
+"Music",
+"mudo"
+],
+[
+391.5,
+391.7,
+"Music",
+"mudo"
+],
+[
+393.82,
+394.22,
+"Sound effect",
+"mudo"
+],
+[
+401.58,
+401.96,
+"Music",
+"mudo"
+],
+[
+403.04,
+403.3,
+"Sound effect",
+"mudo"
+],
+[
+406.28,
+406.52,
+"Sound effect",
+"mudo"
+],
+[
+407.94,
+408.32,
+"Sound effect",
+"mudo"
+],
+[
+410.56,
+411.16,
+"Music",
+"mudo"
+],
+[
+413.02,
+413.16,
+"Sound effect",
+"mudo"
+],
+[
+414.76,
+415.34,
+"Music",
+"mudo"
+],
+[
+419.1,
+419.36,
+"Sound effect",
+"mudo"
+],
+[
+420.88,
+421.0,
+"Speech",
+"fica (fala forte)"
+],
+[
+421.48,
+421.78,
+"Grunt",
+"mudo"
+],
+[
+424.74,
+425.08,
+"Sound effect",
+"mudo"
+],
+[
+428.9,
+429.18,
+"Speech",
+"mudo"
+],
+[
+441.78,
+442.34,
+"Speech",
+"fica (fala forte)"
+],
+[
+442.74,
+444.26,
+"Sound effect",
+"mudo"
+],
+[
+444.84,
+445.06,
+"Door",
+"mudo"
+],
+[
+446.22,
+446.76,
+"Sigh",
+"mudo"
+],
+[
+452.88,
+453.36,
+"Sigh",
+"mudo"
+],
+[
+454.02,
+454.92,
+"Throat clearing",
+"mudo"
+],
+[
+456.4,
+456.76,
+"Speech",
+"fica (fala forte)"
+],
+[
+457.96,
+458.34,
+"Sigh",
+"mudo"
+],
+[
+458.54,
+458.74,
+"Speech",
+"mudo"
+],
+[
+458.88,
+459.14,
+"Speech",
+"fica (fala forte)"
+],
+[
+463.14,
+464.4,
+"Sound effect",
+"mudo"
+],
+[
+466.04,
+466.36,
+"Sigh",
+"mudo"
+],
+[
+470.64,
+470.82,
+"Speech",
+"fica (fala forte)"
+],
+[
+476.08,
+476.3,
+"Sound effect",
+"mudo"
+],
+[
+477.68,
+477.92,
+"Sound effect",
+"mudo"
+],
+[
+478.92,
+479.42,
+"Grunt",
+"mudo"
+],
+[
+482.26,
+482.62,
+"Computer keyboard",
+"mudo"
+],
+[
+483.54,
+483.72,
+"Tick",
+"mudo"
+],
+[
+485.2,
+485.36,
+"Computer keyboard",
+"mudo"
+],
+[
+485.48,
+485.6,
+"Sound effect",
+"mudo"
+],
+[
+489.26,
+489.46,
+"Speech",
+"mudo"
+],
+[
+490.18,
+490.3,
+"Sound effect",
+"mudo"
+],
+[
+491.0,
+491.32,
+"Sound effect",
+"mudo"
+],
+[
+492.58,
+492.88,
+"Sound effect",
+"mudo"
+],
+[
+502.56,
+502.78,
+"Speech",
+"fica (fala forte)"
+],
+[
+505.22,
+505.76,
+"Speech",
+"fica (fala forte)"
+],
+[
+509.62,
+509.78,
+"Speech",
+"fica (fala forte)"
+],
+[
+515.14,
+515.32,
+"Speech",
+"fica (fala forte)"
+],
+[
+526.38,
+526.54,
+"Speech",
+"mudo"
+],
+[
+531.7,
+531.86,
+"Gasp",
+"mudo"
+],
+[
+533.3,
+533.84,
+"Music",
+"mudo"
+],
+[
+538.2,
+538.5,
+"Sound effect",
+"mudo"
+],
+[
+541.44,
+541.64,
+"Sigh",
+"mudo"
+],
+[
+541.82,
+542.12,
+"Sigh",
+"mudo"
+],
+[
+543.5,
+543.62,
+"Sound effect",
+"mudo"
+],
+[
+547.34,
+547.48,
+"Sound effect",
+"mudo"
+],
+[
+548.52,
+548.94,
+"Speech",
+"mudo"
+],
+[
+549.8,
+549.96,
+"Speech",
+"mudo"
+],
+[
+550.14,
+550.28,
+"Sound effect",
+"mudo"
+],
+[
+553.54,
+553.78,
+"Music",
+"mudo"
+],
+[
+555.44,
+555.8,
+"Sound effect",
+"mudo"
+],
+[
+559.06,
+559.26,
+"Music",
+"mudo"
+],
+[
+559.64,
+561.1,
+"Music",
+"mudo"
+],
+[
+561.98,
+562.6,
+"Speech",
+"fica (fala forte)"
+],
+[
+563.36,
+563.6,
+"Speech",
+"fica (fala forte)"
+],
+[
+565.82,
+566.1,
+"Speech",
+"fica (fala forte)"
+],
+[
+573.14,
+573.5,
+"Grunt",
+"mudo"
+],
+[
+574.92,
+575.12,
+"Speech",
+"fica (fala forte)"
+],
+[
+579.1,
+579.48,
+"Speech",
+"fica (fala forte)"
+],
+[
+589.76,
+590.34,
+"Speech",
+"fica (fala forte)"
+],
+[
+603.94,
+606.04,
+"Throat clearing",
+"mudo"
+],
+[
+608.22,
+608.86,
+"Sigh",
+"mudo"
+],
+[
+616.74,
+616.86,
+"Speech",
+"fica (fala forte)"
+],
+[
+617.9,
+618.4,
+"Speech",
+"fica (fala forte)"
+],
+[
+622.66,
+622.9,
+"Speech",
+"fica (fala forte)"
+],
+[
+626.16,
+626.36,
+"Speech",
+"fica (fala forte)"
+],
+[
+632.3,
+632.52,
+"Speech",
+"fica (fala forte)"
+],
+[
+639.96,
+640.1,
+"Sound effect",
+"mudo"
+],
+[
+642.22,
+642.48,
+"Sigh",
+"mudo"
+],
+[
+644.96,
+645.08,
+"Sound effect",
+"mudo"
+],
+[
+648.24,
+649.38,
+"Speech",
+"fica (fala forte)"
+],
+[
+651.9,
+652.1,
+"Sound effect",
+"mudo"
+],
+[
+658.42,
+658.76,
+"Sound effect",
+"mudo"
+],
+[
+659.66,
+659.86,
+"Sound effect",
+"mudo"
+],
+[
+673.34,
+673.62,
+"Speech",
+"fica (fala forte)"
+],
+[
+675.22,
+675.36,
+"Speech",
+"mudo"
+],
+[
+676.12,
+676.42,
+"Speech",
+"fica (fala forte)"
+],
+[
+682.68,
+682.8,
+"Speech",
+"fica (fala forte)"
+],
+[
+697.26,
+697.94,
+"Speech",
+"fica (fala forte)"
+],
+[
+707.62,
+707.8,
+"Sound effect",
+"mudo"
+],
+[
+708.84,
+709.24,
+"Sound effect",
+"mudo"
+],
+[
+712.66,
+713.02,
+"Sliding door",
+"mudo"
+],
+[
+716.98,
+717.14,
+"Sound effect",
+"mudo"
+],
+[
+717.74,
+717.94,
+"Sound effect",
+"mudo"
+],
+[
+728.9,
+729.08,
+"Speech",
+"fica (fala forte)"
+],
+[
+734.6,
+734.86,
+"Sound effect",
+"mudo"
+],
+[
+742.84,
+743.06,
+"Speech",
+"fica (fala forte)"
+],
+[
+752.3,
+752.5,
+"Speech",
+"fica (fala forte)"
+],
+[
+755.16,
+755.38,
+"Speech",
+"fica (palavras: Um beijo e um abraço.)"
+],
+[
+758.2,
+758.56,
+"Speech",
+"mudo"
+],
+[
+760.54,
+760.7,
+"Sound effect",
+"mudo"
+],
+[
+765.22,
+765.76,
+"Sigh",
+"mudo"
+],
+[
+767.44,
+769.66,
+"Speech",
+"fica (fala forte)"
+],
+[
+769.86,
+770.08,
+"Gasp",
+"mudo"
+],
+[
+770.24,
+770.42,
+"Gasp",
+"mudo"
+],
+[
+776.58,
+779.66,
+"Cough",
+"mudo"
+],
+[
+779.9,
+780.34,
+"Speech",
+"fica (fala forte)"
+],
+[
+782.4,
+782.56,
+"Speech",
+"fica (fala forte)"
+],
+[
+787.06,
+787.6,
+"Speech",
+"fica (fala forte)"
+],
+[
+789.28,
+789.4,
+"Speech",
+"fica (fala forte)"
+],
+[
+796.3,
+796.66,
+"Speech",
+"fica (fala forte)"
+],
+[
+797.76,
+798.1,
+"Speech",
+"fica (fala forte)"
+],
+[
+801.66,
+802.42,
+"Speech",
+"fica (fala forte)"
+],
+[
+808.42,
+808.6,
+"Speech",
+"fica (fala forte)"
+],
+[
+810.64,
+810.82,
+"Speech",
+"fica (fala forte)"
+],
+[
+833.74,
+833.9,
+"Speech",
+"fica (fala forte)"
+],
+[
+835.24,
+835.72,
+"Speech",
+"fica (fala forte)"
+],
+[
+855.2,
+855.36,
+"Speech",
+"mudo"
+],
+[
+860.68,
+860.8,
+"Speech",
+"fica (fala forte)"
+],
+[
+870.3,
+870.42,
+"Speech",
+"fica (fala forte)"
+],
+[
+883.42,
+883.68,
+"Speech",
+"fica (fala forte)"
+],
+[
+887.12,
+887.86,
+"Speech",
+"fica (fala forte)"
+],
+[
+888.88,
+889.08,
+"Speech",
+"mudo"
+],
+[
+889.44,
+889.72,
+"Speech",
+"fica (fala forte)"
+],
+[
+890.82,
+891.08,
+"Speech",
+"fica (fala forte)"
+],
+[
+893.86,
+894.22,
+"Speech",
+"fica (fala forte)"
+],
+[
+910.94,
+911.26,
+"Speech",
+"fica (fala forte)"
+],
+[
+929.38,
+929.52,
+"Speech",
+"fica (fala forte)"
+],
+[
+958.42,
+958.54,
+"Speech",
+"mudo"
+],
+[
+959.28,
+959.62,
+"Speech",
+"fica (fala forte)"
+],
+[
+960.44,
+960.64,
+"Speech",
+"fica (fala forte)"
+],
+[
+965.08,
+965.32,
+"Speech",
+"fica (fala forte)"
+],
+[
+966.54,
+966.76,
+"Sound effect",
+"mudo"
+],
+[
+970.38,
+971.62,
+"Speech",
+"fica (fala forte)"
+],
+[
+1008.5,
+1009.1,
+"Grunt",
+"mudo"
+],
+[
+1013.86,
+1013.98,
+"Speech",
+"fica (fala forte)"
+],
+[
+1024.24,
+1024.44,
+"Speech",
+"fica (fala forte)"
+],
+[
+1026.08,
+1026.3,
+"Speech",
+"fica (fala forte)"
+],
+[
+1027.6,
+1027.9,
+"Speech",
+"fica (fala forte)"
+],
+[
+1065.66,
+1065.94,
+"Speech",
+"fica (fala forte)"
+],
+[
+1066.58,
+1067.32,
+"Grunt",
+"mudo"
+],
+[
+1092.04,
+1092.18,
+"Speech",
+"fica (palavras: Muito bom.)"
+],
+[
+1092.42,
+1092.68,
+"Speech",
+"fica (fala forte)"
+],
+[
+1101.34,
+1101.5,
+"Speech",
+"fica (fala forte)"
+],
+[
+1123.82,
+1124.16,
+"Speech",
+"fica (fala forte)"
+],
+[
+1153.02,
+1153.16,
+"Speech",
+"mudo"
+],
+[
+1155.1,
+1155.48,
+"Speech",
+"fica (fala forte)"
+],
+[
+1158.38,
+1158.5,
+"Speech",
+"fica (fala forte)"
+],
+[
+1160.74,
+1161.82,
+"Gasp",
+"mudo"
+],
+[
+1162.0,
+1162.98,
+"Music",
+"mudo"
+],
+[
+1165.44,
+1165.6,
+"Sound effect",
+"mudo"
+],
+[
+1166.0,
+1166.6,
+"Sigh",
+"mudo"
+],
+[
+1168.76,
+1169.1,
+"Speech",
+"mudo"
+],
+[
+1169.54,
+1170.38,
+"Speech",
+"fica (fala forte)"
+],
+[
+1204.82,
+1205.1,
+"Speech",
+"fica (fala forte)"
+],
+[
+1222.56,
+1222.72,
+"Sound effect",
+"mudo"
+],
+[
+1226.02,
+1226.16,
+"Sound effect",
+"mudo"
+],
+[
+1227.3,
+1227.64,
+"Sound effect",
+"mudo"
+],
+[
+1227.96,
+1228.1,
+"Sound effect",
+"mudo"
+],
+[
+1229.02,
+1229.88,
+"Gasp",
+"mudo"
+],
+[
+1234.0,
+1234.12,
+"Music",
+"mudo"
+],
+[
+1236.94,
+1237.1,
+"Music",
+"mudo"
+],
+[
+1243.48,
+1243.64,
+"Speech",
+"fica (fala forte)"
+],
+[
+1245.78,
+1246.0,
+"Speech",
+"fica (fala forte)"
+],
+[
+1256.88,
+1258.7,
+"Gasp",
+"fica (palavras: Ha, ha, ha, ha!)"
+],
+[
+1259.92,
+1260.44,
+"Speech",
+"fica (fala forte)"
+],
+[
+1261.44,
+1261.64,
+"Sigh",
+"mudo"
+],
+[
+1268.42,
+1268.64,
+"Speech",
+"mudo"
+],
+[
+1289.42,
+1289.6,
+"Sound effect",
+"mudo"
+],
+[
+1293.5,
+1293.78,
+"Sigh",
+"mudo"
+],
+[
+1303.12,
+1303.64,
+"Speech",
+"fica (fala forte)"
+],
+[
+1322.0,
+1322.32,
+"Speech",
+"fica (fala forte)"
+],
+[
+1329.12,
+1329.3,
+"Speech",
+"fica (fala forte)"
+],
+[
+1332.72,
+1333.1,
+"Gasp",
+"mudo"
+],
+[
+1339.5,
+1339.64,
+"Speech",
+"fica (fala forte)"
+],
+[
+1341.12,
+1341.24,
+"Speech",
+"fica (fala forte)"
+],
+[
+1342.54,
+1342.66,
+"Speech",
+"fica (fala forte)"
+],
+[
+1343.38,
+1343.52,
+"Speech",
+"fica (fala forte)"
+],
+[
+1356.18,
+1356.38,
+"Speech",
+"fica (fala forte)"
+],
+[
+1356.82,
+1356.96,
+"Speech",
+"mudo"
+],
+[
+1358.36,
+1359.06,
+"Sigh",
+"mudo"
+],
+[
+1359.18,
+1359.98,
+"Sound effect",
+"mudo"
+],
+[
+1360.76,
+1361.28,
+"Sigh",
+"mudo"
+],
+[
+1363.54,
+1363.68,
+"Speech",
+"fica (fala forte)"
+],
+[
+1364.38,
+1364.52,
+"Speech",
+"fica (fala forte)"
+],
+[
+1367.3,
+1367.44,
+"Speech",
+"fica (fala forte)"
+],
+[
+1374.78,
+1374.96,
+"Speech",
+"fica (fala forte)"
+],
+[
+1375.36,
+1376.86,
+"Speech",
+"fica (fala forte)"
+],
+[
+1377.12,
+1377.46,
+"Speech",
+"mudo"
+],
+[
+1385.62,
+1385.82,
+"Speech",
+"fica (fala forte)"
+],
+[
+1391.36,
+1391.64,
+"Speech",
+"fica (fala forte)"
+],
+[
+1393.92,
+1394.4,
+"Speech",
+"fica (fala forte)"
+],
+[
+1397.6,
+1397.82,
+"Speech",
+"fica (fala forte)"
+],
+[
+1418.78,
+1418.96,
+"Speech",
+"fica (fala forte)"
+],
+[
+1421.66,
+1422.32,
+"Speech",
+"mudo"
+],
+[
+1455.68,
+1456.0,
+"Speech",
+"mudo"
+],
+[
+1456.38,
+1456.64,
+"Music",
+"mudo"
+],
+[
+1458.02,
+1458.16,
+"Speech",
+"fica (fala forte)"
+],
+[
+1463.96,
+1464.14,
+"Speech",
+"fica (fala forte)"
+],
+[
+1468.46,
+1468.62,
+"Speech",
+"fica (fala forte)"
+],
+[
+1475.64,
+1475.84,
+"Speech",
+"fica (fala forte)"
+],
+[
+1482.8,
+1483.58,
+"Speech",
+"fica (fala forte)"
+],
+[
+1489.8,
+1489.92,
+"Music",
+"mudo"
+],
+[
+1490.64,
+1491.16,
+"Music",
+"mudo"
+],
+[
+1492.18,
+1492.32,
+"Speech",
+"mudo"
+],
+[
+1492.96,
+1493.12,
+"Speech",
+"fica (fala forte)"
+],
+[
+1504.1,
+1504.58,
+"Speech",
+"fica (fala forte)"
+],
+[
+1506.68,
+1506.86,
+"Speech",
+"fica (fala forte)"
+],
+[
+1542.34,
+1542.56,
+"Sound effect",
+"mudo"
+],
+[
+1547.88,
+1548.18,
+"Speech",
+"fica (fala forte)"
+],
+[
+1550.34,
+1550.56,
+"Speech",
+"fica (fala forte)"
+],
+[
+1554.06,
+1554.24,
+"Speech",
+"fica (fala forte)"
+],
+[
+1555.58,
+1555.7,
+"Speech",
+"fica (fala forte)"
+],
+[
+1556.88,
+1557.04,
+"Speech",
+"fica (fala forte)"
+],
+[
+1559.08,
+1559.32,
+"Speech",
+"fica (fala forte)"
+],
+[
+1562.6,
+1562.78,
+"Speech",
+"fica (fala forte)"
+],
+[
+1563.72,
+1563.84,
+"Speech",
+"fica (fala forte)"
+],
+[
+1564.86,
+1565.12,
+"Speech",
+"fica (fala forte)"
+],
+[
+1567.3,
+1567.66,
+"Speech",
+"fica (fala forte)"
+],
+[
+1570.18,
+1570.3,
+"Speech",
+"fica (fala forte)"
+],
+[
+1576.38,
+1576.56,
+"Speech",
+"fica (fala forte)"
+],
+[
+1578.08,
+1578.2,
+"Speech",
+"fica (fala forte)"
+],
+[
+1609.02,
+1609.6,
+"Speech",
+"mudo"
+],
+[
+1610.4,
+1610.58,
+"Speech",
+"fica (fala forte)"
+],
+[
+1617.36,
+1617.56,
+"Speech",
+"mudo"
+],
+[
+1626.5,
+1627.16,
+"Grunt",
+"mudo"
+],
+[
+1629.24,
+1630.18,
+"Speech",
+"fica (fala forte)"
+],
+[
+1634.32,
+1634.52,
+"Speech",
+"fica (fala forte)"
+],
+[
+1670.42,
+1670.64,
+"Speech",
+"fica (fala forte)"
+],
+[
+1672.94,
+1673.2,
+"Speech",
+"fica (fala forte)"
+],
+[
+1678.6,
+1678.78,
+"Speech",
+"fica (fala forte)"
+],
+[
+1681.84,
+1682.02,
+"Speech",
+"fica (fala forte)"
+],
+[
+1691.08,
+1691.28,
+"Speech",
+"fica (fala forte)"
+],
+[
+1696.12,
+1696.24,
+"Speech",
+"mudo"
+],
+[
+1708.46,
+1708.92,
+"Speech",
+"fica (fala forte)"
+],
+[
+1710.2,
+1710.92,
+"Sound effect",
+"mudo"
+],
+[
+1729.32,
+1729.52,
+"Sound effect",
+"mudo"
+],
+[
+1733.8,
+1733.96,
+"Sound effect",
+"mudo"
+],
+[
+1747.1,
+1747.38,
+"Music",
+"mudo"
+],
+[
+1747.52,
+1747.8,
+"Music",
+"mudo"
+],
+[
+1748.06,
+1748.22,
+"Sound effect",
+"mudo"
+],
+[
+1754.64,
+1755.1,
+"Speech",
+"fica (fala forte)"
+],
+[
+1761.26,
+1761.46,
+"Speech",
+"fica (fala forte)"
+],
+[
+1775.66,
+1776.04,
+"Speech",
+"fica (fala forte)"
+],
+[
+1776.2,
+1776.82,
+"Gasp",
+"mudo"
+],
+[
+1778.92,
+1779.52,
+"Speech",
+"fica (fala forte)"
+],
+[
+1781.0,
+1781.2,
+"Sound effect",
+"mudo"
+],
+[
+1786.42,
+1786.8,
+"Sigh",
+"mudo"
+],
+[
+1789.68,
+1789.8,
+"Sound effect",
+"mudo"
+],
+[
+1790.26,
+1790.6,
+"Sound effect",
+"mudo"
+],
+[
+1792.08,
+1792.48,
+"Sound effect",
+"mudo"
+],
+[
+1794.16,
+1794.52,
+"Tick-tock",
+"mudo"
+],
+[
+1794.76,
+1795.08,
+"Sound effect",
+"mudo"
+],
+[
+1801.86,
+1802.28,
+"Sound effect",
+"mudo"
+],
+[
+1802.42,
+1802.58,
+"Door",
+"mudo"
+],
+[
+1803.62,
+1803.92,
+"Sound effect",
+"mudo"
+],
+[
+1809.52,
+1809.88,
+"Speech",
+"fica (fala forte)"
+],
+[
+1810.3,
+1810.5,
+"Speech",
+"mudo"
+],
+[
+1816.78,
+1816.92,
+"Grunt",
+"mudo"
+],
+[
+1819.36,
+1819.72,
+"Speech",
+"fica (fala forte)"
+],
+[
+1822.14,
+1822.5,
+"Gasp",
+"fica (palavras: E aí E aí)"
+],
+[
+1824.46,
+1824.6,
+"Speech",
+"fica (fala forte)"
+],
+[
+1829.82,
+1829.94,
+"Speech",
+"mudo"
+],
+[
+1833.48,
+1833.76,
+"Speech",
+"fica (fala forte)"
+],
+[
+1881.72,
+1881.9,
+"Speech",
+"fica (fala forte)"
+],
+[
+1885.76,
+1886.12,
+"Gasp",
+"mudo"
+],
+[
+1889.48,
+1889.62,
+"Speech",
+"mudo"
+],
+[
+1890.46,
+1890.66,
+"Speech",
+"fica (fala forte)"
+],
+[
+1894.12,
+1894.24,
+"Speech",
+"mudo"
+],
+[
+1899.18,
+1899.3,
+"Speech",
+"fica (fala forte)"
+],
+[
+1908.42,
+1908.56,
+"Speech",
+"fica (fala forte)"
+],
+[
+1911.58,
+1911.94,
+"Speech",
+"fica (fala forte)"
+],
+[
+1923.1,
+1923.74,
+"Speech",
+"mudo"
+],
+[
+1927.36,
+1927.9,
+"Speech",
+"fica (fala forte)"
+],
+[
+1930.98,
+1931.42,
+"Speech",
+"fica (fala forte)"
+],
+[
+1941.24,
+1941.36,
+"Speech",
+"fica (fala forte)"
+],
+[
+1945.48,
+1945.64,
+"Speech",
+"fica (fala forte)"
+],
+[
+1953.32,
+1953.46,
+"Speech",
+"fica (fala forte)"
+],
+[
+1967.92,
+1968.2,
+"Speech",
+"fica (fala forte)"
+],
+[
+1973.28,
+1973.46,
+"Speech",
+"fica (fala forte)"
+],
+[
+1974.72,
+1974.86,
+"Speech",
+"mudo"
+],
+[
+1977.44,
+1977.76,
+"Speech",
+"fica (fala forte)"
+],
+[
+1993.86,
+1994.06,
+"Speech",
+"fica (fala forte)"
+],
+[
+1997.82,
+1998.74,
+"Speech",
+"fica (fala forte)"
+],
+[
+2004.3,
+2004.42,
+"Speech",
+"fica (fala forte)"
+],
+[
+2006.7,
+2006.9,
+"Speech",
+"fica (fala forte)"
+],
+[
+2008.8,
+2009.04,
+"Speech",
+"fica (fala forte)"
+],
+[
+2010.72,
+2010.94,
+"Speech",
+"fica (fala forte)"
+],
+[
+2034.96,
+2035.12,
+"Speech",
+"fica (fala forte)"
+],
+[
+2042.06,
+2042.22,
+"Speech",
+"fica (fala forte)"
+],
+[
+2063.22,
+2063.34,
+"Speech",
+"mudo"
+],
+[
+2067.6,
+2067.74,
+"Speech",
+"fica (fala forte)"
+],
+[
+2072.92,
+2073.06,
+"Speech",
+"fica (fala forte)"
+],
+[
+2083.58,
+2083.72,
+"Speech",
+"fica (fala forte)"
+],
+[
+2084.48,
+2084.6,
+"Gasp",
+"mudo"
+],
+[
+2086.02,
+2088.24,
+"Gasp",
+"mudo"
+],
+[
+2090.94,
+2091.1,
+"Speech",
+"fica (fala forte)"
+],
+[
+2091.82,
+2091.98,
+"Speech",
+"fica (fala forte)"
+],
+[
+2098.98,
+2099.1,
+"Music",
+"mudo"
+],
+[
+2101.26,
+2102.08,
+"Sound effect",
+"mudo"
+],
+[
+2102.6,
+2102.72,
+"Music",
+"mudo"
+],
+[
+2104.9,
+2105.22,
+"Speech",
+"fica (fala forte)"
+],
+[
+2109.82,
+2110.02,
+"Speech",
+"mudo"
+],
+[
+2113.92,
+2114.5,
+"Speech",
+"fica (fala forte)"
+],
+[
+2114.88,
+2115.68,
+"Snicker",
+"fica (risada)"
+],
+[
+2116.9,
+2117.06,
+"Speech",
+"fica (fala forte)"
+],
+[
+2117.96,
+2118.16,
+"Speech",
+"mudo"
+],
+[
+2119.54,
+2119.84,
+"Speech",
+"fica (fala forte)"
+],
+[
+2121.78,
+2122.02,
+"Speech",
+"fica (fala forte)"
+],
+[
+2133.48,
+2133.6,
+"Speech",
+"mudo"
+],
+[
+2165.48,
+2165.62,
+"Speech",
+"fica (fala forte)"
+],
+[
+2171.82,
+2172.0,
+"Speech",
+"mudo"
+],
+[
+2177.44,
+2177.56,
+"Speech",
+"fica (fala forte)"
+],
+[
+2179.96,
+2180.08,
+"Speech",
+"fica (fala forte)"
+],
+[
+2182.44,
+2182.64,
+"Speech",
+"fica (fala forte)"
+],
+[
+2190.32,
+2190.5,
+"Speech",
+"fica (fala forte)"
+],
+[
+2200.78,
+2200.94,
+"Speech",
+"fica (fala forte)"
+],
+[
+2205.1,
+2205.24,
+"Speech",
+"mudo"
+],
+[
+2213.76,
+2214.5,
+"Gasp",
+"mudo"
+],
+[
+2217.84,
+2220.54,
+"Throat clearing",
+"mudo"
+],
+[
+2222.18,
+2222.56,
+"Throat clearing",
+"mudo"
+],
+[
+2224.34,
+2224.8,
+"Gasp",
+"mudo"
+],
+[
+2236.74,
+2237.0,
+"Speech",
+"fica (fala forte)"
+],
+[
+2249.7,
+2249.98,
+"Sound effect",
+"mudo"
+],
+[
+2263.96,
+2264.2,
+"Sound effect",
+"mudo"
+],
+[
+2267.76,
+2267.88,
+"Speech",
+"mudo"
+],
+[
+2270.08,
+2270.32,
+"Speech",
+"fica (fala forte)"
+],
+[
+2277.9,
+2279.66,
+"Throat clearing",
+"mudo"
+],
+[
+2286.7,
+2286.84,
+"Speech",
+"fica (fala forte)"
+],
+[
+2288.98,
+2289.76,
+"Grunt",
+"mudo"
+],
+[
+2294.12,
+2294.7,
+"Speech",
+"fica (fala forte)"
+],
+[
+2296.0,
+2296.14,
+"Speech",
+"mudo"
+],
+[
+2300.56,
+2300.86,
+"Speech",
+"fica (fala forte)"
+],
+[
+2308.52,
+2308.7,
+"Speech",
+"fica (fala forte)"
+],
+[
+2311.82,
+2311.98,
+"Speech",
+"fica (fala forte)"
+],
+[
+2347.82,
+2347.94,
+"Speech",
+"fica (fala forte)"
+],
+[
+2358.28,
+2358.4,
+"Speech",
+"mudo"
+],
+[
+2383.32,
+2383.46,
+"Speech",
+"fica (fala forte)"
+],
+[
+2401.1,
+2401.22,
+"Speech",
+"fica (fala forte)"
+],
+[
+2405.78,
+2406.22,
+"Speech",
+"fica (fala forte)"
+],
+[
+2407.24,
+2407.58,
+"Speech",
+"fica (fala forte)"
+],
+[
+2437.64,
+2437.78,
+"Speech",
+"fica (fala forte)"
+],
+[
+2439.3,
+2439.46,
+"Speech",
+"fica (palavras: Até a próxima!)"
+],
+[
+2439.92,
+2440.36,
+"Tick",
+"mudo"
+],
+[
+2445.52,
+2446.04,
+"Speech",
+"fica (fala forte)"
+],
+[
+2456.58,
+2456.7,
+"Speech",
+"fica (fala forte)"
+],
+[
+2467.1,
+2467.24,
+"Speech",
+"fica (fala forte)"
+],
+[
+2479.98,
+2480.24,
+"Music",
+"mudo"
+],
+[
+2481.44,
+2481.66,
+"Speech",
+"fica (fala forte)"
+],
+[
+2486.12,
+2487.32,
+"Snicker",
+"fica (risada)"
+],
+[
+2487.84,
+2488.32,
+"Sigh",
+"mudo"
+],
+[
+2489.78,
+2490.18,
+"Speech",
+"fica (fala forte)"
+],
+[
+2490.88,
+2491.2,
+"Speech",
+"fica (fala forte)"
+],
+[
+2495.26,
+2495.42,
+"Speech",
+"fica (fala forte)"
+],
+[
+2499.66,
+2499.86,
+"Speech",
+"fica (fala forte)"
+],
+[
+2505.38,
+2505.56,
+"Speech",
+"fica (fala forte)"
+],
+[
+2508.3,
+2508.46,
+"Speech",
+"fica (fala forte)"
+],
+[
+2520.12,
+2520.6,
+"Speech",
+"fica (fala forte)"
+],
+[
+2530.24,
+2530.5,
+"Speech",
+"fica (fala forte)"
+],
+[
+2531.32,
+2531.54,
+"Speech",
+"fica (fala forte)"
+],
+[
+2536.16,
+2537.74,
+"Throat clearing",
+"mudo"
+],
+[
+2544.84,
+2545.02,
+"Speech",
+"mudo"
+],
+[
+2547.86,
+2547.98,
+"Speech",
+"fica (fala forte)"
+],
+[
+2559.28,
+2559.66,
+"Speech",
+"fica (fala forte)"
+],
+[
+2568.34,
+2568.46,
+"Speech",
+"fica (fala forte)"
+],
+[
+2569.86,
+2569.98,
+"Speech",
+"fica (fala forte)"
+],
+[
+2575.86,
+2576.0,
+"Speech",
+"mudo"
+],
+[
+2576.66,
+2577.1,
+"Grunt",
+"mudo"
+],
+[
+2604.26,
+2604.54,
+"Speech",
+"fica (fala forte)"
+],
+[
+2615.82,
+2616.18,
+"Music",
+"mudo"
+],
+[
+2616.42,
+2616.54,
+"Sound effect",
+"mudo"
+],
+[
+2617.8,
+2618.18,
+"Speech",
+"fica (fala forte)"
+],
+[
+2618.94,
+2619.34,
+"Sound effect",
+"mudo"
+],
+[
+2620.18,
+2622.38,
+"Throat clearing",
+"mudo"
+],
+[
+2622.76,
+2622.96,
+"Sigh",
+"mudo"
+],
+[
+2627.64,
+2627.9,
+"Speech",
+"fica (fala forte)"
+],
+[
+2629.86,
+2630.22,
+"Speech",
+"fica (fala forte)"
+],
+[
+2633.26,
+2633.5,
+"Speech",
+"fica (fala forte)"
+],
+[
+2633.74,
+2634.2,
+"Speech",
+"fica (fala forte)"
+],
+[
+2640.2,
+2640.34,
+"Speech",
+"mudo"
+],
+[
+2640.46,
+2640.6,
+"Sound effect",
+"mudo"
+],
+[
+2643.02,
+2643.28,
+"Speech",
+"fica (fala forte)"
+],
+[
+2643.52,
+2643.68,
+"Sound effect",
+"mudo"
+],
+[
+2655.72,
+2656.0,
+"Speech",
+"fica (fala forte)"
+],
+[
+2658.42,
+2658.64,
+"Speech",
+"fica (fala forte)"
+],
+[
+2660.6,
+2660.74,
+"Speech",
+"fica (fala forte)"
+],
+[
+2664.2,
+2665.74,
+"Throat clearing",
+"mudo"
+],
+[
+2676.14,
+2676.32,
+"Speech",
+"fica (fala forte)"
+],
+[
+2698.96,
+2699.22,
+"Speech",
+"mudo"
+],
+[
+2699.7,
+2700.06,
+"Speech",
+"mudo"
+],
+[
+2703.08,
+2703.24,
+"Speech",
+"mudo"
+],
+[
+2705.64,
+2705.8,
+"Speech",
+"fica (fala forte)"
+],
+[
+2717.58,
+2717.78,
+"Speech",
+"fica (fala forte)"
+],
+[
+2718.74,
+2719.08,
+"Grunt",
+"mudo"
+],
+[
+2720.92,
+2721.12,
+"Speech",
+"fica (fala forte)"
+],
+[
+2726.0,
+2726.18,
+"Speech",
+"fica (fala forte)"
+],
+[
+2729.2,
+2729.42,
+"Speech",
+"fica (fala forte)"
+],
+[
+2731.18,
+2731.4,
+"Speech",
+"fica (fala forte)"
+],
+[
+2732.42,
+2732.58,
+"Speech",
+"fica (fala forte)"
+],
+[
+2737.48,
+2737.6,
+"Speech",
+"fica (fala forte)"
+],
+[
+2738.12,
+2738.34,
+"Speech",
+"fica (fala forte)"
+],
+[
+2746.6,
+2746.72,
+"Speech",
+"fica (fala forte)"
+],
+[
+2755.3,
+2755.64,
+"Speech",
+"fica (fala forte)"
+],
+[
+2758.84,
+2758.98,
+"Speech",
+"fica (fala forte)"
+],
+[
+2768.46,
+2768.62,
+"Speech",
+"fica (fala forte)"
+],
+[
+2770.7,
+2770.94,
+"Speech",
+"fica (fala forte)"
+],
+[
+2785.64,
+2786.28,
+"Speech",
+"fica (fala forte)"
+],
+[
+2788.24,
+2788.38,
+"Speech",
+"mudo"
+],
+[
+2802.06,
+2802.28,
+"Sound effect",
+"fica (palavras: Um beijo e até a próxima!)"
+],
+[
+2804.04,
+2804.2,
+"Speech",
+"fica (fala forte)"
+],
+[
+2807.46,
+2807.66,
+"Speech",
+"fica (fala forte)"
+],
+[
+2837.84,
+2838.12,
+"Sound effect",
+"mudo"
+],
+[
+2840.76,
+2841.06,
+"Speech",
+"fica (fala forte)"
+],
+[
+2861.32,
+2861.44,
+"Speech",
+"fica (fala forte)"
+],
+[
+2867.5,
+2867.62,
+"Gasp",
+"mudo"
+],
+[
+2879.38,
+2880.2,
+"Throat clearing",
+"mudo"
+],
+[
+2880.34,
+2880.94,
+"Throat clearing",
+"mudo"
+],
+[
+2881.42,
+2882.7,
+"Speech",
+"fica (fala forte)"
+],
+[
+2907.26,
+2907.92,
+"Throat clearing",
+"fica (palavras: E aí, gente, até o próximo vídeo.)"
+],
+[
+2908.26,
+2908.9,
+"Sigh",
+"fica (palavras: Um beijo e até a próxima!)"
+],
+[
+2910.72,
+2911.2,
+"Sigh",
+"mudo"
+],
+[
+2911.6,
+2912.7,
+"Throat clearing",
+"fica (palavras: E aí)"
+],
+[
+2913.18,
+2913.86,
+"Sigh",
+"fica (palavras: O que é isso?)"
+],
+[
+2914.3,
+2914.92,
+"Speech",
+"fica (fala forte)"
+],
+[
+2915.18,
+2915.56,
+"Throat clearing",
+"mudo"
+],
+[
+2915.74,
+2916.16,
+"Throat clearing",
+"mudo"
+],
+[
+2916.4,
+2916.6,
+"Chuckle, chortle",
+"fica (risada)"
+],
+[
+2917.26,
+2917.96,
+"Knock",
+"mudo"
+],
+[
+2920.42,
+2920.62,
+"Sigh",
+"mudo"
+],
+[
+2923.08,
+2923.32,
+"Speech",
+"fica (fala forte)"
+],
+[
+2926.38,
+2926.52,
+"Speech",
+"fica (fala forte)"
+],
+[
+2935.52,
+2935.8,
+"Sound effect",
+"mudo"
+],
+[
+2938.6,
+2938.88,
+"Speech",
+"fica (fala forte)"
+],
+[
+2945.98,
+2946.18,
+"Whoosh, swoosh, swish",
+"mudo"
+],
+[
+2951.72,
+2951.86,
+"Speech",
+"mudo"
+],
+[
+2959.94,
+2960.24,
+"Sound effect",
+"mudo"
+],
+[
+2968.44,
+2968.7,
+"Speech",
+"fica (fala forte)"
+],
+[
+2986.44,
+2986.74,
+"Speech",
+"fica (fala forte)"
+],
+[
+2993.4,
+2994.0,
+"Grunt",
+"mudo"
+],
+[
+2999.96,
+3000.08,
+"Music",
+"mudo"
+],
+[
+3000.52,
+3000.8,
+"Music",
+"mudo"
+],
+[
+3001.0,
+3001.22,
+"Music",
+"mudo"
+],
+[
+3004.14,
+3004.38,
+"Sigh",
+"mudo"
+],
+[
+3005.86,
+3006.14,
+"Speech",
+"mudo"
+],
+[
+3031.66,
+3031.86,
+"Speech",
+"fica (fala forte)"
+],
+[
+3051.94,
+3052.12,
+"Speech",
+"fica (fala forte)"
+],
+[
+3091.14,
+3092.6,
+"Sound effect",
+"mudo"
+],
+[
+3094.68,
+3094.88,
+"Speech",
+"mudo"
+],
+[
+3098.28,
+3098.42,
+"Sound effect",
+"mudo"
+],
+[
+3105.04,
+3105.24,
+"Speech",
+"mudo"
+],
+[
+3113.92,
+3115.14,
+"Speech",
+"fica (fala forte)"
+],
+[
+3121.42,
+3121.54,
+"Sound effect",
+"mudo"
+],
+[
+3126.06,
+3126.22,
+"Sound effect",
+"mudo"
+],
+[
+3133.78,
+3133.94,
+"Music",
+"mudo"
+],
+[
+3140.06,
+3140.4,
+"Music",
+"mudo"
+],
+[
+3142.86,
+3144.12,
+"Music",
+"mudo"
+],
+[
+3144.78,
+3146.06,
+"Sigh",
+"mudo"
+],
+[
+3147.08,
+3147.38,
+"Speech",
+"mudo"
+],
+[
+3152.02,
+3152.22,
+"Speech",
+"mudo"
+],
+[
+3168.78,
+3169.02,
+"Speech",
+"fica (fala forte)"
+],
+[
+3188.56,
+3188.68,
+"Speech",
+"fica (fala forte)"
+],
+[
+3202.68,
+3203.28,
+"Speech",
+"fica (fala forte)"
+],
+[
+3207.9,
+3208.1,
+"Speech",
+"fica (fala forte)"
+],
+[
+3211.96,
+3213.24,
+"Sigh",
+"fica (palavras: O que é isso?)"
+],
+[
+3226.84,
+3227.04,
+"Speech",
+"fica (fala forte)"
+],
+[
+3234.94,
+3235.06,
+"Speech",
+"fica (fala forte)"
+],
+[
+3236.26,
+3236.52,
+"Speech",
+"fica (fala forte)"
+],
+[
+3239.34,
+3239.46,
+"Speech",
+"fica (fala forte)"
+],
+[
+3244.44,
+3244.6,
+"Speech",
+"fica (fala forte)"
+],
+[
+3246.86,
+3247.06,
+"Speech",
+"fica (fala forte)"
+],
+[
+3263.54,
+3263.8,
+"Sound effect",
+"mudo"
+],
+[
+3265.46,
+3265.58,
+"Sound effect",
+"mudo"
+],
+[
+3266.1,
+3266.28,
+"Speech",
+"fica (fala forte)"
+],
+[
+3287.56,
+3287.72,
+"Speech",
+"mudo"
+],
+[
+3293.94,
+3294.12,
+"Speech",
+"fica (fala forte)"
+],
+[
+3297.68,
+3297.86,
+"Speech",
+"fica (fala forte)"
+],
+[
+3319.08,
+3319.34,
+"Sound effect",
+"mudo"
+],
+[
+3323.76,
+3324.38,
+"Speech",
+"fica (fala forte)"
+],
+[
+3332.94,
+3333.24,
+"Music",
+"mudo"
+],
+[
+3336.88,
+3337.5,
+"Speech",
+"fica (fala forte)"
+],
+[
+3349.4,
+3349.66,
+"Speech",
+"fica (fala forte)"
+],
+[
+3359.18,
+3360.06,
+"Fart",
+"mudo"
+],
+[
+3360.96,
+3361.3,
+"Speech",
+"mudo"
+],
+[
+3362.8,
+3362.94,
+"Speech",
+"fica (fala forte)"
+],
+[
+3372.36,
+3372.48,
+"Speech",
+"fica (fala forte)"
+],
+[
+3374.92,
+3375.26,
+"Speech",
+"fica (fala forte)"
+],
+[
+3382.58,
+3382.78,
+"Speech",
+"fica (fala forte)"
+],
+[
+3384.24,
+3384.4,
+"Speech",
+"fica (fala forte)"
+],
+[
+3391.86,
+3392.18,
+"Speech",
+"fica (fala forte)"
+],
+[
+3409.66,
+3410.2,
+"Speech",
+"fica (fala forte)"
+],
+[
+3424.12,
+3424.36,
+"Speech",
+"fica (fala forte)"
+],
+[
+3424.84,
+3424.96,
+"Speech",
+"fica (fala forte)"
+],
+[
+3441.5,
+3441.78,
+"Speech",
+"fica (fala forte)"
+],
+[
+3442.56,
+3443.02,
+"Speech",
+"fica (fala forte)"
+],
+[
+3469.2,
+3469.52,
+"Speech",
+"mudo"
+],
+[
+3471.28,
+3471.58,
+"Music",
+"mudo"
+],
+[
+3471.8,
+3472.06,
+"Sound effect",
+"mudo"
+],
+[
+3473.26,
+3473.76,
+"Speech",
+"fica (fala forte)"
+],
+[
+3474.9,
+3475.12,
+"Sound effect",
+"mudo"
+],
+[
+3478.8,
+3479.16,
+"Sound effect",
+"mudo"
+],
+[
+3480.86,
+3481.06,
+"Speech",
+"mudo"
+],
+[
+3490.78,
+3490.98,
+"Sound effect",
+"mudo"
+],
+[
+3493.16,
+3493.66,
+"Speech",
+"fica (fala forte)"
+],
+[
+3498.98,
+3499.14,
+"Speech",
+"fica (fala forte)"
+],
+[
+3504.76,
+3505.3,
+"Scrape",
+"mudo"
+],
+[
+3505.44,
+3505.58,
+"Scrape",
+"mudo"
+],
+[
+3513.16,
+3513.34,
+"Sound effect",
+"mudo"
+],
+[
+3513.82,
+3514.02,
+"Sound effect",
+"mudo"
+],
+[
+3515.94,
+3516.52,
+"Speech",
+"fica (fala forte)"
+],
+[
+3519.54,
+3519.82,
+"Speech",
+"fica (fala forte)"
+],
+[
+3522.5,
+3522.84,
+"Speech",
+"fica (fala forte)"
+],
+[
+3524.36,
+3524.78,
+"Speech",
+"fica (fala forte)"
+],
+[
+3529.16,
+3529.4,
+"Sound effect",
+"mudo"
+],
+[
+3559.72,
+3559.94,
+"Speech",
+"fica (fala forte)"
+],
+[
+3561.06,
+3561.18,
+"Speech",
+"fica (fala forte)"
+],
+[
+3574.78,
+3574.94,
+"Speech",
+"mudo"
+],
+[
+3601.2,
+3601.36,
+"Sound effect",
+"mudo"
+],
+[
+3601.66,
+3602.14,
+"Music",
+"mudo"
+],
+[
+3602.44,
+3602.86,
+"Speech",
+"fica (fala forte)"
+],
+[
+3603.72,
+3604.78,
+"Snicker",
+"fica (risada)"
+],
+[
+3605.38,
+3605.98,
+"Sigh",
+"mudo"
+],
+[
+3606.74,
+3606.96,
+"Sigh",
+"mudo"
+],
+[
+3607.24,
+3608.0,
+"Music",
+"mudo"
+],
+[
+3608.56,
+3608.72,
+"Sound effect",
+"mudo"
+],
+[
+3617.72,
+3617.96,
+"Speech",
+"mudo"
+],
+[
+3629.84,
+3630.42,
+"Speech",
+"fica (fala forte)"
+],
+[
+3631.6,
+3631.9,
+"Speech",
+"fica (palavras: Um abraço.)"
+],
+[
+3634.96,
+3635.14,
+"Speech",
+"mudo"
+],
+[
+3635.82,
+3637.22,
+"Throat clearing",
+"mudo"
+],
+[
+3668.74,
+3668.86,
+"Speech",
+"fica (fala forte)"
+],
+[
+3671.96,
+3672.48,
+"Grunt",
+"mudo"
+],
+[
+3698.24,
+3698.4,
+"Speech",
+"mudo"
+],
+[
+3746.04,
+3746.22,
+"Speech",
+"fica (fala forte)"
+],
+[
+3751.76,
+3752.1,
+"Speech",
+"fica (fala forte)"
+],
+[
+3752.78,
+3753.0,
+"Sound effect",
+"mudo"
+],
+[
+3756.72,
+3757.04,
+"Speech",
+"fica (fala forte)"
+],
+[
+3762.64,
+3762.82,
+"Speech",
+"fica (fala forte)"
+],
+[
+3768.98,
+3769.16,
+"Speech",
+"fica (fala forte)"
+],
+[
+3771.58,
+3771.74,
+"Speech",
+"fica (fala forte)"
+],
+[
+3781.28,
+3781.58,
+"Speech",
+"fica (fala forte)"
+],
+[
+3783.1,
+3783.76,
+"Speech",
+"mudo"
+],
+[
+3785.32,
+3785.56,
+"Sound effect",
+"mudo"
+],
+[
+3786.78,
+3786.92,
+"Sound effect",
+"mudo"
+],
+[
+3788.24,
+3788.46,
+"Sound effect",
+"mudo"
+]
+]
+}

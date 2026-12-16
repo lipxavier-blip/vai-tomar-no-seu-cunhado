@@ -1,0 +1,242 @@
+[
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 95.88,
+"c1": 96.64,
+"ctx": "que você é perdoado, mas tá bom. ⟦⟧ Não tá saindo episódio e parte da",
+"sobre": 0,
+"iso": "Eeeeeem...",
+"antes": "Esperado que você é perdoado, mas tá bom. Não tá saindo episódio.",
+"depois": "Esperado que você é perdoado, mas tá bom. Não tá saindo episódio.",
+"perdeu": [],
+"ganhou": []
+},
+{
+"faixa": "fel",
+"tipo": "é isso",
+"c0": 210.02,
+"c1": 211.05,
+"ctx": "desses bradios? Ótimo episódio, viu, gente? Recomendo. ⟦É, isso⟧ aí, drogas. Então você tá feliz. Entendi.",
+"sobre": 0,
+"iso": "É.",
+"antes": "É, isso aí, drogas.",
+"depois": "E aí, drogas!",
+"perdeu": [
+"isso"
+],
+"ganhou": []
+},
+{
+"faixa": "fel",
+"tipo": "é isso",
+"c0": 244.32,
+"c1": 245.38,
+"ctx": "Então você tá feliz. Entendi. É, cara, ⟦é isso.⟧ Como foi sua semana no Bruno foi",
+"sobre": 0,
+"iso": "É, é isso.",
+"antes": "é cara é é isso é como foi sua semana",
+"depois": "É, cara, como foi sua semana?",
+"perdeu": [
+"e",
+"e",
+"isso",
+"e"
+],
+"ganhou": []
+},
+{
+"faixa": "fel",
+"tipo": "é isso",
+"c0": 445.37,
+"c1": 446.57,
+"ctx": "consigo pensar mais entendeu é é mas ⟦é isso⟧ vamos vamos começar o episódio que eu",
+"sobre": 0,
+"iso": "É isso.",
+"antes": "É, mas é isso. Vamos começar o episódio, Bruno?",
+"depois": "É, mas vamos começar o episódio, Bruno.",
+"perdeu": [
+"e",
+"isso"
+],
+"ganhou": []
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 471.28,
+"c1": 471.68,
+"ctx": "aí, Bruno, é porque você teve uma ⟦⟧ viagem, entendeu? Nada de interessante aconteceu na",
+"sobre": 0,
+"iso": "",
+"antes": "É porque você teve uma viagem, entendeu? Nada de interessante aconteceu na minha vida.",
+"depois": "É porque você teve uma viagem, entendeu? Nada de interessante aconteceu na minha vida.",
+"perdeu": [],
+"ganhou": []
+},
+{
+"faixa": "fel",
+"tipo": "é isso",
+"c0": 477.61,
+"c1": 477.94,
+"ctx": "um cavalo e cuidei do meu filho, ⟦é isso,⟧ entendeu? Então conta pra nós aí o",
+"sobre": 0,
+"iso": "Tchau tchau.",
+"antes": "Eu só trabalhei igual um cavalo e cuidei do meu filho, é isso, entendeu? Então, conta pra nós aí o que que...",
+"depois": "Eu só trabalhei igual um cavalo e cuidei do meu filho, entendeu? Então, conta pra nós aí o que que...",
+"perdeu": [
+"e",
+"isso"
+],
+"ganhou": []
+},
+{
+"faixa": "fel",
+"tipo": "é isso",
+"c0": 702.76,
+"c1": 703.39,
+"ctx": "mas é a divisão de responsabilidade pô ⟦é isso⟧ é tipo assim por exemplo aqui em",
+"sobre": 0,
+"iso": "",
+"antes": "mas é a divisão de responsabilidade, isso é tipo assim por exemplo aqui em casa",
+"depois": "mas é a divisão de responsabilidade tipo assim por exemplo aqui em casa",
+"perdeu": [
+"isso",
+"e"
+],
+"ganhou": []
+},
+{
+"faixa": "bru",
+"tipo": "repetição",
+"c0": 1049.74,
+"c1": 1050.35,
+"ctx": "único dia que eu ia teoricamente gastar ⟦esse ticket,⟧ esse ticket de refeição, seria no sábado",
+"sobre": 0,
+"iso": "chica-chic.",
+"antes": "Então, o único dia que eu ia teoricamente gastar esse ticket, esse ticket de refeição seria no sábado da tarde.",
+"depois": "Então, o único dia que eu ia, teoricamente, gastar esse ticket de refeição seria no sábado da tarde.",
+"perdeu": [
+"esse",
+"ticket"
+],
+"ganhou": []
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 1066.56,
+"c1": 1067.12,
+"ctx": "outros, eles chamaram de brunch, mais comida. ⟦⟧ E aí no almoço à tarde, eu",
+"sobre": 0,
+"iso": "Ê...",
+"antes": "Pront, mais comida. E aí, no almoço, à tarde, eu...",
+"depois": "Pronto, mais comida. E aí, no almoço, à tarde, eu...",
+"perdeu": [],
+"ganhou": []
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 1148.4,
+"c1": 1148.93,
+"ctx": "isso. Aham. 190 pila num Uber, cara. ⟦⟧ Quero demais aí. Quero. Por favor. Eu",
+"sobre": 0,
+"iso": "",
+"antes": "Pila num Uber, cara.",
+"depois": "Pila num Uber, cara.",
+"perdeu": [],
+"ganhou": []
+},
+{
+"faixa": "bru",
+"tipo": "éee",
+"c0": 1169.53,
+"c1": 1169.99,
+"ctx": "tenha assunto. Tá bom, tá bom, beleza. ⟦⟧ quando você responde o formulário eles davam",
+"sobre": 0,
+"iso": "É...",
+"antes": "Tá bom, tá bom, beleza.",
+"depois": "Tá bom, tá bom, beleza.",
+"perdeu": [],
+"ganhou": []
+},
+{
+"faixa": "bru",
+"tipo": "é isso",
+"c0": 1549.07,
+"c1": 1549.72,
+"ctx": "É a capital da loucura. Enfim, e ⟦é isso.⟧ E aí, churrasca um cantano, Reine, que",
+"sobre": 0,
+"iso": "E é isso.",
+"antes": "É, loucura. Enfim, e é isso? E aí, churrasca um cantano ra...",
+"depois": "é loucura enfim e aí churrasca um cantano raio",
+"perdeu": [
+"e",
+"e",
+"isso"
+],
+"ganhou": []
+},
+{
+"faixa": "fel",
+"tipo": "éee",
+"c0": 1791.61,
+"c1": 1792.09,
+"ctx": "mas cara não é todo dia véi ⟦⟧ e e e ainda sim não é",
+"sobre": 0,
+"iso": "e...",
+"antes": "Cara, não é todo dia. E ainda assim, não é até duas horas da manhã.",
+"depois": "Cara, não é todo dia. E ainda assim, não é até duas horas da manhã.",
+"perdeu": [],
+"ganhou": []
+},
+{
+"faixa": "fel",
+"tipo": "é isso",
+"c0": 3143.06,
+"c1": 3143.4,
+"ctx": "cantando evidências que eu acho insuportável e ⟦é isso⟧ aí então né desculpa gente esse traço",
+"sobre": 0,
+"iso": "e assim.",
+"antes": "evidências que eu acho insuportável e é isso aí então desculpa",
+"depois": "evidências que eu acho insuportável e é então desculpa",
+"perdeu": [
+"isso",
+"ai"
+],
+"ganhou": []
+},
+{
+"faixa": "bru",
+"tipo": "é isso",
+"c0": 3516.84,
+"c1": 3517.76,
+"ctx": "de jeito em um, sim, loucura né, ⟦é isso,⟧ aí Felipe, contei a festa toda, fui",
+"sobre": 0,
+"iso": "É isso.",
+"antes": "É isso. Aí, Felipe, contei a festa toda.",
+"depois": "Aí, Felipe, contei a festa tudo.",
+"perdeu": [
+"isso",
+"ai"
+],
+"ganhou": []
+},
+{
+"faixa": "bru",
+"tipo": "é isso",
+"c0": 3779.43,
+"c1": 3780.09,
+"ctx": "ame ele. Ter filho é muito bom. ⟦É isso.⟧ Deus abençoe vocês. Tchau. Sobe o som,",
+"sobre": 0,
+"iso": "Ace!",
+"antes": "Faça um filho e ame ele. O filho é muito bom. É isso. Deus abençoe vocês. Tchau.",
+"depois": "passa um filho e ame ele. O filho é muito bom. Deus abençoe vocês. Tchau.",
+"perdeu": [
+"e",
+"isso"
+],
+"ganhou": []
+}
+]
