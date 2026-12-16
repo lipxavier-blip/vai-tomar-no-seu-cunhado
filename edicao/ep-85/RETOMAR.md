@@ -43,3 +43,9 @@ candidatos/ruídos → página do mapa.
 - Ele vai ouvir o corte inteiro depois. Título e descrição: descricao-ep-85.html (raiz do repo), porta 8826 → descricao-ep-85-aprovada.json. Capa: ele disse que NÃO é comigo ("Capa não"). Créditos em creditos-ep-85.md.
 
 - 16/12 15:53: título "Festa da firma" e descrição aprovados (descricao-ep-85.md); músicas sobem assim. Transcrição em transcricoes/85-festa-da-firma/. FALTA: ele ouvir o corte 1 inteiro (porta 8825) e a capa chegar na pasta 85. Push só quando o episódio estiver subindo.
+
+- 16/12 16:14: começo refeito, opção A (corte 13,7–75,12) já no edit.py, SEM render. Ele está ouvindo o corte 1 (60:58) na porta 8825; os minutos dele convertem por mapa_c1.json (do corte 1, não regravar). Quando salvar decisoes-c1.json: aplicar tudo e renderizar o corte 2 (`EP=85 V=2 bash render_leve.sh`).
+
+- 16/12: ele ouviu e disse "Aprovado" no chat. Gerando o corte 2 = corte 1 + começo novo (opção A), sem outros ajustes.
+
+- 16/12: **CORTE 2 É O FINAL** (60:36, -16,0 LUFS, -2,6 dBTP): `Episódio 85 - corte 2 (normalizado).mp3`. Igual ao corte 1 aprovado, só com o começo da opção A. Falta a capa; depois /publicar-episodio-vtnsc. Corte 1 e prévias 1 e 2 só saem do disco com o ok dele.

@@ -35,7 +35,7 @@ S_ = lambda t: int(round(t * 44100))
 # ---- tempos na linha do tempo do Riverside (segundos) ----
 START, END = 1.6, 3784.0              # começa no "Quer que bate palma?" do Bruno (decisão dele no mapa); termina no "Sobe o som, Rômulo!"
 CUTS = [(2766.95, 2786.7),            # 46:07 "eu tô gritando?" e a explicação do headset
-        (13.7, 52.75),                # 0:14 qual áudio vai pro Rômulo; volta no "então eu não preciso nem preocupar" (prévias do corte 1: sem isso o "não vai fazer diferença" ficava sem contexto)
+        (13.7, 75.12),                # 0:14 assunto do áudio/Audacity sai inteiro, com o "não vai fazer diferença"; emenda em "eu quero fazer só, rapidinho aqui" (opção A, 16/12)
         (2612.4, 2620.45)]            # 43:32 silêncio + "foi mal, eu tô falando no mudo"; emenda em "já é uma parada de porco"
 FINOS = [(95.83, 96.91, 'éee fel (marcado na mão)'),         # decisoes-finos.json, 16/12
          (244.32, 246.89, 'é isso fel (marcado na mão)'),
