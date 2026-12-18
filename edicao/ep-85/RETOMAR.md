@@ -51,3 +51,9 @@ candidatos/ruídos → página do mapa.
 - 16/12: **CORTE 2 É O FINAL** (60:36, -16,0 LUFS, -2,6 dBTP): `Episódio 85 - corte 2 (normalizado).mp3`. Igual ao corte 1 aprovado, só com o começo da opção A. Falta a capa; depois /publicar-episodio-vtnsc. Corte 1 e prévias 1 e 2 só saem do disco com o ok dele.
 
 - Corte 1 e prévias na Lixeira (ok dele, 16/12). Título e descrição passados pra ele mandar pra Paula fazer a capa.
+
+## 18/12: publicação
+- Capas chegaram e conferidas. Spreaker RASCUNHO 77133321 (T6 ep 85, 8 tags, descrição e 📬 ok no GET). Token do YouTube vale (testado 18/12).
+- Audiograma renderizando em ~/Podcasts/.../Audiogramas/Episódio 85 - Festa da firma.mp4. Depois: upload privado (descricao-youtube-85.txt na pasta 85), thumbnail, commit + push, ficha do Obsidian.
+- Ficha da wiki já escrita, sem commit. legenda-instagram-85.txt na pasta 85.
+- 18/12 ~12h30: YouTube PRIVADO OpgbHCZs6z8. Ficha do Obsidian criada. Falta: ele publicar nos dois, Instagram pelo celular; depois conferir por API e concluir no Task X (notas → 86).
