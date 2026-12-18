@@ -57,3 +57,4 @@ candidatos/ruídos → página do mapa.
 - Audiograma renderizando em ~/Podcasts/.../Audiogramas/Episódio 85 - Festa da firma.mp4. Depois: upload privado (descricao-youtube-85.txt na pasta 85), thumbnail, commit + push, ficha do Obsidian.
 - Ficha da wiki já escrita, sem commit. legenda-instagram-85.txt na pasta 85.
 - 18/12 ~12h30: YouTube PRIVADO OpgbHCZs6z8. Ficha do Obsidian criada. Falta: ele publicar nos dois, Instagram pelo celular; depois conferir por API e concluir no Task X (notas → 86).
+- 18/12: NO AR nos três (Spreaker, YouTube, Instagram). Task X → 86. Ep 85 fechado.
